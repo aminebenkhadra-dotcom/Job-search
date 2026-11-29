@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:31:01Z",
+ "updated": "2026-11-29T22:51:54Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -10,6 +10,20 @@
   "Fed Africa"
  ],
  "offers": [
+  {
+   "id": "kitea-head-of-marketing-customer-intelligence-casablanca-2026-09",
+   "title": "Head Of Marketing & Customer Intelligence",
+   "company": "KITEA",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 80,
+   "why": "Marketing, 10 ans minimum demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/head-of-marketing-customer-intelligence-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-09-29",
+   "first_seen": "2026-11-29",
+   "auto": true
+  },
   {
    "id": "ifcar-rtm-kenitra-2026-10",
    "title": "Responsable Trade Marketing (H/F)",
@@ -219,6 +233,20 @@
    "auto": true
   },
   {
+   "id": "kitea-category-manager-casablanca-2026-09",
+   "title": "Category Manager",
+   "company": "KITEA",
+   "place": "Casablanca",
+   "family": "Category",
+   "chances": 58,
+   "why": "Category management, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/category-manager-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-09-29",
+   "first_seen": "2026-11-29",
+   "auto": true
+  },
+  {
    "id": "michael-page-cabinet-de-category-manager-buyer-h-f-casablanca-2025-12",
    "title": "Category Manager / Buyer (H/F)",
    "company": "Michael Page · cabinet de recrutement",
@@ -273,6 +301,20 @@
    "source": "Michael Page",
    "posted": "",
    "first_seen": "2026-10-27"
+  },
+  {
+   "id": "innoflex-responsable-marketing-et-digital-casablanca-2026-09",
+   "title": "Responsable Marketing et Digital",
+   "company": "Innoflex",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 55,
+   "why": "Marketing, 3 ans minimum demandés, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/innoflex/jobs/responsable-marketing-et-digital-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-09-29",
+   "first_seen": "2026-11-29",
+   "auto": true
   },
   {
    "id": "maymana-directeur-commercial-rabat-2026-10",
@@ -362,6 +404,20 @@
    "deadline": "2027-01-24"
   },
   {
+   "id": "innoflex-e-commerce-brand-manager-enia-had-soualem-2026-09",
+   "title": "E-commerce & Brand Manager – Enia",
+   "company": "Innoflex",
+   "place": "Had Soualem",
+   "family": "Marque & produit",
+   "chances": 51,
+   "why": "Marque et produit, 5 à 9 ans demandés. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/innoflex/jobs/e-commerce-brand-manager-enia-had-soualem",
+   "source": "Jobzyn",
+   "posted": "2026-09-29",
+   "first_seen": "2026-11-29",
+   "auto": true
+  },
+  {
    "id": "confidentiel-chef-de-produits-casablanca-2026-10",
    "title": "Chef De Produits",
    "company": "Confidentiel",
@@ -387,6 +443,20 @@
    "source": "Talent.com",
    "posted": "2026-11-02",
    "first_seen": "2026-11-03",
+   "auto": true
+  },
+  {
+   "id": "groupe-assiette-nordique-responsable-developpement-commercial-casablanca-2026-09",
+   "title": "Responsable Développement Commercial",
+   "company": "Groupe Assiette Nordique",
+   "place": "Casablanca",
+   "family": "Vente & comptes clés",
+   "chances": 50,
+   "why": "Vente et comptes clés, 10 ans minimum demandés, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/groupe-assiette-nordique/jobs/responsable-developpement-commercial-casablanca-1",
+   "source": "Jobzyn",
+   "posted": "2026-09-29",
+   "first_seen": "2026-11-29",
    "auto": true
   },
   {
@@ -683,6 +753,20 @@
    "first_seen": "2026-10-29"
   },
   {
+   "id": "inwi-manager-marketing-offres-home-casablanca-2026-09",
+   "title": "Manager Marketing offres Home",
+   "company": "inwi",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 39,
+   "why": "Marketing, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/inwi/jobs/manager-marketing-offres-home-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-09-29",
+   "first_seen": "2026-11-29",
+   "auto": true
+  },
+  {
    "id": "xcdm-maroc-directeur-commercial-et-marketing-immobilier-casablanca-2026-10",
    "title": "Directeur Commercial et Marketing Immobilier",
    "company": "XCDM Maroc",
@@ -870,6 +954,20 @@
    "auto": true
   },
   {
+   "id": "kitea-responsable-commercial-specialiste-des-cuisi-casablanca-2026-09",
+   "title": "Responsable Commercial – Spécialiste des Cuisines H/F - Casablanca",
+   "company": "KITEA",
+   "place": "Casablanca",
+   "family": "Vente & comptes clés",
+   "chances": 36,
+   "why": "Vente et comptes clés, 6 à 9 ans demandés. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/responsable-commercial-specialiste-des-cuisines-hf---casablanca-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-09-29",
+   "first_seen": "2026-11-29",
+   "auto": true
+  },
+  {
    "id": "m-automotiv-directeur-de-marques-h-f-casablanca-2026-10",
    "title": "Directeur de Marques (H/F)",
    "company": "M-AUTOMOTIV",
@@ -922,6 +1020,20 @@
    "source": "Indeed",
    "posted": "2026-09-14",
    "first_seen": "2026-10-12"
+  },
+  {
+   "id": "alya-pay-growth-marketing-manager-casablanca-2026-09",
+   "title": "Growth Marketing Manager",
+   "company": "ALYA PAY",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 35,
+   "why": "Marketing, secteur éloigné de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/alya-pay/jobs/growth-marketing-manager-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-09-29",
+   "first_seen": "2026-11-29",
+   "auto": true
   },
   {
    "id": "bic-associate-manager-modern-market-key-account-casablanca-2026-10",
@@ -1089,6 +1201,20 @@
    "source": "Talent.com",
    "posted": "2026-11-27",
    "first_seen": "2026-11-27",
+   "auto": true
+  },
+  {
+   "id": "bank-of-africa-marketing-manager-mre-casablanca-2026-09",
+   "title": "Marketing Manager MRE",
+   "company": "BANK OF AFRICA",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 33,
+   "why": "Marketing, 5 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/bank-of-africa/jobs/marketing-manager-mre-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-09-29",
+   "first_seen": "2026-11-29",
    "auto": true
   },
   {
@@ -1562,134 +1688,6 @@
    "first_seen": "2026-11-29",
    "auto": true,
    "deadline": "2026-12-13"
-  },
-  {
-   "id": "centrale-automobile-cher-responsable-des-ventes-reseau-casablanca-2026-09",
-   "title": "Responsable des Ventes Réseau",
-   "company": "Centrale Automobile Chérifienne (CAC)",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 24,
-   "why": "Vente et comptes clés, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/centrale-automobile-chérifienne-cac/jobs/responsable-des-ventes-reseau-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-09-29",
-   "first_seen": "2026-11-29",
-   "auto": true
-  },
-  {
-   "id": "inyad-key-account-manager-casablanca-2026-11",
-   "title": "Key Account Manager",
-   "company": "Inyad",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 24,
-   "why": "Vente et comptes clés, 3 à 5 ans demandés. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-key-account-manager-recrutement-inyad-casablanca-187041.html",
-   "source": "ReKrute",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-29",
-   "auto": true,
-   "deadline": "2026-11-30"
-  },
-  {
-   "id": "crit-chef-des-ventes-secteur-automobile-casablanca-2026-11",
-   "title": "Chef Des Ventes – Secteur Automobile",
-   "company": "CRIT",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 22,
-   "why": "Vente et comptes clés, 3 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-chef-des-ventes-secteur-automobile-recrutement-crit-casablanca-188527.html",
-   "source": "ReKrute",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-29",
-   "auto": true,
-   "deadline": "2027-01-16"
-  },
-  {
-   "id": "jobzyn-confidential-responsable-commercial-senior-h-f-casablanca-2026-09",
-   "title": "Responsable Commercial Senior H/F",
-   "company": "Jobzyn Confidential",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 19,
-   "why": "Vente et comptes clés, 7 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/jobzyn-confidential/jobs/responsable-commercial-senior-hf-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-09-29",
-   "first_seen": "2026-11-29",
-   "auto": true
-  },
-  {
-   "id": "innoflex-responsable-commercial-reseau-traditionnel-had-soualem-2026-09",
-   "title": "Responsable Commercial Réseau traditionnel",
-   "company": "Innoflex",
-   "place": "Had Soualem",
-   "family": "Vente & comptes clés",
-   "chances": 18,
-   "why": "Vente et comptes clés, 5 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/innoflex/jobs/responsable-commercial-reseau-traditionnel-had-soualem",
-   "source": "Jobzyn",
-   "posted": "2026-09-29",
-   "first_seen": "2026-11-29",
-   "auto": true
-  },
-  {
-   "id": "michael-page-cabinet-de-country-manager-h-f-coatings-casablanca-2026-06",
-   "title": "Country Manager H/F (coatings)",
-   "company": "Michael Page · cabinet de recrutement",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 17,
-   "why": "Direction, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/country-manager-hf-coatings-casablanca/ref/jn-062026-7045645",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-11-29",
-   "auto": true
-  },
-  {
-   "id": "orange-maroc-key-account-manager-grands-comptes-gc-casablanca-2026-09",
-   "title": "Key Account Manager Grands Comptes (GC)",
-   "company": "Orange Maroc",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 16,
-   "why": "Vente et comptes clés, 7 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/orange-maroc/jobs/key-account-manager-grands-comptes-gc-casablanca-1",
-   "source": "Jobzyn",
-   "posted": "2026-09-29",
-   "first_seen": "2026-11-29",
-   "auto": true
-  },
-  {
-   "id": "confidentiel-key-account-manager-casablanca-2026-10",
-   "title": "Key Account Manager",
-   "company": "Confidentiel",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 16,
-   "why": "Vente et comptes clés, 5 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.marocadres.com/Offre?id=2568",
-   "source": "MaroCadres",
-   "posted": "2026-10-22",
-   "first_seen": "2026-11-29",
-   "auto": true
-  },
-  {
-   "id": "ma-navette-responsable-grands-comptes-casablanca-2026-11",
-   "title": "Responsable Grands Comptes",
-   "company": "MA-NAVETTE",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 16,
-   "why": "Vente et comptes clés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/ma-navette/jobs/responsable-grands-comptes-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-11-02",
-   "first_seen": "2026-11-29",
-   "auto": true
   }
  ]
 }
