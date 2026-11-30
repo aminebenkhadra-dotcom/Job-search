@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:51:54Z",
+ "updated": "2026-11-30T17:23:22Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -1049,20 +1049,6 @@
    "first_seen": "2026-10-12"
   },
   {
-   "id": "confidentiel-directeur-trice-marketing-et-communication-marrakech-2026-10",
-   "title": "Directeur(trice) Marketing et Communication",
-   "company": "Es Saadi Marrakech Resort · hôtellerie de luxe",
-   "place": "Marrakech",
-   "family": "Marketing",
-   "chances": 35,
-   "why": "Direction marketing d'un palace, à votre niveau. Frein : spécialiste de l'hôtellerie de luxe exigé, poste à Marrakech.",
-   "url": "https://www.rekrute.com/offre-emploi-directeurtrice-marketing-et-communication-recrutement-confidentiel-marrakech-186981.html",
-   "source": "ReKrute",
-   "posted": "2026-10-06",
-   "first_seen": "2026-10-20",
-   "deadline": "2026-11-29"
-  },
-  {
    "id": "confidentiel-digital-marketing-manager-casablanca-2026-10",
    "title": "Digital Marketing Manager",
    "company": "Confidentiel",
@@ -1355,6 +1341,20 @@
    "source": "Jobzyn",
    "posted": "2026-10-27",
    "first_seen": "2026-11-01",
+   "auto": true
+  },
+  {
+   "id": "cih-bank-responsable-digital-banking-casablanca-2026-11",
+   "title": "Responsable Digital Banking",
+   "company": "CIH BANK",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 31,
+   "why": "Marketing, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=648258186352334437",
+   "source": "Talent.com",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30",
    "auto": true
   },
   {
