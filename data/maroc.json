@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:23:22Z",
+ "updated": "2026-12-02T00:17:28Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -940,20 +940,6 @@
    "deadline": "2027-01-27"
   },
   {
-   "id": "orange-maroc-senior-manager-marketing-ict-casablanca-2026-09",
-   "title": "Senior Manager Marketing ICT",
-   "company": "Orange Maroc",
-   "place": "Casablanca",
-   "family": "Marketing",
-   "chances": 36,
-   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/orange-maroc/jobs/senior-manager-marketing-ict-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-09-01",
-   "first_seen": "2026-11-01",
-   "auto": true
-  },
-  {
    "id": "kitea-responsable-commercial-specialiste-des-cuisi-casablanca-2026-09",
    "title": "Responsable Commercial – Spécialiste des Cuisines H/F - Casablanca",
    "company": "KITEA",
@@ -994,19 +980,6 @@
    "posted": "2026-11-06",
    "first_seen": "2026-11-24",
    "auto": true
-  },
-  {
-   "id": "ncc-maroc-responsable-marketing-operationnel-casablanca-2026-09",
-   "title": "Responsable Marketing Opérationnel",
-   "company": "NCC Maroc",
-   "place": "Casablanca",
-   "family": "Marketing",
-   "chances": 35,
-   "why": "Marketing opérationnel, votre savoir-faire. Estimation d'après l'intitulé seul.",
-   "url": "https://to.indeed.com/aaw9p9286zpn",
-   "source": "Indeed",
-   "posted": "2026-09-02",
-   "first_seen": "2026-10-12"
   },
   {
    "id": "cosmomaroc-responsable-marketing-foxyfox-fes-2026-09",
@@ -1688,6 +1661,34 @@
    "first_seen": "2026-11-29",
    "auto": true,
    "deadline": "2026-12-13"
+  },
+  {
+   "id": "michael-page-cabinet-de-directeur-general-h-f-kenitra-2026-10",
+   "title": "Directeur Général H/F",
+   "company": "Michael Page · cabinet de recrutement",
+   "place": "Kénitra",
+   "family": "Direction",
+   "chances": 25,
+   "why": "Direction, 15 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.michaelpageafrica.com/fr/job-detail/directeur-general-hf-kenitra/ref/jn-102026-7131179",
+   "source": "Michael Page",
+   "posted": "",
+   "first_seen": "2026-12-02",
+   "auto": true
+  },
+  {
+   "id": "centrale-automobile-cher-responsable-des-ventes-reseau-casablanca-2026-10",
+   "title": "Responsable des Ventes Réseau",
+   "company": "Centrale Automobile Chérifienne (CAC)",
+   "place": "Casablanca",
+   "family": "Vente & comptes clés",
+   "chances": 24,
+   "why": "Vente et comptes clés, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/centrale-automobile-chérifienne-cac/jobs/responsable-des-ventes-reseau-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-10-02",
+   "first_seen": "2026-12-02",
+   "auto": true
   }
  ]
 }
