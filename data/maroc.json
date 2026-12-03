@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-02T00:17:28Z",
+ "updated": "2026-12-03T05:32:50Z",
  "sources": [
   "ReKrute",
   "Exekutive",
   "Michael Page",
   "Talent.com",
   "Jobzyn",
-  "MaroCadres",
   "Fed Africa"
  ],
  "offers": [
@@ -36,6 +35,20 @@
    "source": "Indeed",
    "posted": "2026-10-20",
    "first_seen": "2026-10-12"
+  },
+  {
+   "id": "flutter-sea-sales-director-casablanca-2026-11",
+   "title": "Sales Director",
+   "company": "Flutter SEA",
+   "place": "Casablanca",
+   "family": "Direction",
+   "chances": 75,
+   "why": "Direction, secteur proche de votre parcours, univers des jeux, déjà pratiqué, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=647991781820532084",
+   "source": "Talent.com",
+   "posted": "2026-11-29",
+   "first_seen": "2026-12-03",
+   "auto": true
   },
   {
    "id": "michael-page-cabinet-de-directeur-commercial-h-f-distribution-fmcg-casablanca-2026-10",
@@ -1247,6 +1260,34 @@
    "auto": true
   },
   {
+   "id": "experienciah-digital-marketing-agent-casablanca-2026-12",
+   "title": "DIGITAL MARKETING AGENT",
+   "company": "EXPERIENCIAH",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 33,
+   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=601042461500255603",
+   "source": "Talent.com",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "auto": true
+  },
+  {
+   "id": "experienciah-marketing-event-manager-kaan-casablanca-2026-12",
+   "title": "Marketing & Event Manager Kaan",
+   "company": "EXPERIENCIAH",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 33,
+   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=572323538288051688",
+   "source": "Talent.com",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "auto": true
+  },
+  {
    "id": "accorhotel-general-manager-nador-nador-2026-10",
    "title": "General Manager Nador",
    "company": "AccorHotel",
@@ -1645,49 +1686,6 @@
    "source": "Jobzyn",
    "posted": "",
    "first_seen": "2026-10-30",
-   "auto": true
-  },
-  {
-   "id": "xcdm-maroc-trucks-sales-manager-casablanca-2026-10",
-   "title": "Trucks Sales Manager",
-   "company": "XCDM Maroc",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 26,
-   "why": "Vente et comptes clés, 10 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-trucks-sales-manager-recrutement-xcdm-maroc-casablanca-187483.html",
-   "source": "ReKrute",
-   "posted": "2026-10-13",
-   "first_seen": "2026-11-29",
-   "auto": true,
-   "deadline": "2026-12-13"
-  },
-  {
-   "id": "michael-page-cabinet-de-directeur-general-h-f-kenitra-2026-10",
-   "title": "Directeur Général H/F",
-   "company": "Michael Page · cabinet de recrutement",
-   "place": "Kénitra",
-   "family": "Direction",
-   "chances": 25,
-   "why": "Direction, 15 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/directeur-general-hf-kenitra/ref/jn-102026-7131179",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-12-02",
-   "auto": true
-  },
-  {
-   "id": "centrale-automobile-cher-responsable-des-ventes-reseau-casablanca-2026-10",
-   "title": "Responsable des Ventes Réseau",
-   "company": "Centrale Automobile Chérifienne (CAC)",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 24,
-   "why": "Vente et comptes clés, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/centrale-automobile-chérifienne-cac/jobs/responsable-des-ventes-reseau-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-10-02",
-   "first_seen": "2026-12-02",
    "auto": true
   }
  ]
