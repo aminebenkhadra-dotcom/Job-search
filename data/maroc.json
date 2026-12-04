@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:19:26Z",
+ "updated": "2026-12-04T19:52:52Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -757,19 +757,6 @@
    "auto": true
   },
   {
-   "id": "michael-page-sales-manager-fmcg-marrakech-2026-09",
-   "title": "Sales Manager FMCG",
-   "company": "Michael Page · multinationale grande consommation",
-   "place": "Marrakech",
-   "family": "Vente & comptes clés",
-   "chances": 40,
-   "why": "Boissons et grande consommation appréciées, 3 à 8 ans de vente terrain. Frein : poste régional, en dessous de votre niveau.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/sales-manager-fmcg-hf-marrakech/ref/jn-092026-7102197",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-10-12"
-  },
-  {
    "id": "loreal-luxe-head-of-sales-casablanca-2026-10",
    "title": "Head of Sales · L'Oréal Luxe",
    "company": "L'Oréal",
@@ -1287,6 +1274,20 @@
    "source": "Talent.com",
    "posted": "2026-11-26",
    "first_seen": "2026-11-26",
+   "auto": true
+  },
+  {
+   "id": "cih-bank-chef-fe-de-projet-marketing-marche-des-profe-casablanca-2026-11",
+   "title": "Chef(fe) de Projet Marketing – Marché des Professionnels et TPE.",
+   "company": "CIH BANK",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 33,
+   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=648245826975698196",
+   "source": "Talent.com",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-04",
    "auto": true
   },
   {
