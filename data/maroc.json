@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-03T05:32:50Z",
+ "updated": "2026-12-04T06:19:26Z",
  "sources": [
   "ReKrute",
   "Exekutive",
   "Michael Page",
   "Talent.com",
   "Jobzyn",
+  "MaroCadres",
   "Fed Africa"
  ],
  "offers": [
@@ -559,6 +560,20 @@
    "auto": true
   },
   {
+   "id": "experienciah-directeur-directrice-commercial-e-marketing-agadir-2026-12",
+   "title": "Directeur / Directrice Commercial(e) & Marketing - The View Agadir",
+   "company": "EXPERIENCIAH",
+   "place": "Agadir",
+   "family": "Direction",
+   "chances": 49,
+   "why": "Direction. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=560656538546147307",
+   "source": "Talent.com",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "auto": true
+  },
+  {
    "id": "haut-commissariat-au-pla-expert-senior-en-communication-institutionne-rabat-2026-11",
    "title": "Expert Senior en Communication Institutionnelle (H/F)",
    "company": "Haut Commissariat au Plan (HCP)",
@@ -667,6 +682,21 @@
    "source": "Indeed",
    "posted": "2026-10-20",
    "first_seen": "2026-10-12"
+  },
+  {
+   "id": "vital-fer-directeur-commercial-specialite-bois-casablanca-2026-12",
+   "title": "Directeur Commercial_Spécialité BOIS_",
+   "company": "Vital Fer",
+   "place": "Casablanca",
+   "family": "Direction",
+   "chances": 43,
+   "why": "Direction, 10 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-directeur-commercial_specialite-bois_-recrutement-vital-fer-casablanca-189276.html",
+   "source": "ReKrute",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "auto": true,
+   "deadline": "2027-02-03"
   },
   {
    "id": "ds-smith-responsable-commercial-region-sud-agadir-2026-10",
@@ -1659,34 +1689,6 @@
    "first_seen": "2026-11-26",
    "auto": true,
    "deadline": "2026-12-24"
-  },
-  {
-   "id": "marrakech-responsable-marketing-digital-marrakech-2026-11",
-   "title": "Responsable marketing digital.",
-   "company": "Marrakech",
-   "place": "Marrakech",
-   "family": "Marketing",
-   "chances": 27,
-   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=647686248933950836",
-   "source": "Talent.com",
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-26",
-   "auto": true
-  },
-  {
-   "id": "ceva-logistics-sales-management-manager-casablanca-2026-10",
-   "title": "Sales Management Manager",
-   "company": "CEVA Logistics",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 26,
-   "why": "Vente et comptes clés, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/ceva-logistics/jobs/sales-management-manager-casablanca",
-   "source": "Jobzyn",
-   "posted": "",
-   "first_seen": "2026-10-30",
-   "auto": true
   }
  ]
 }
