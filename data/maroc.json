@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:52:52Z",
+ "updated": "2026-12-05T14:40:53Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -416,6 +416,20 @@
    "first_seen": "2026-11-24",
    "auto": true,
    "deadline": "2027-01-24"
+  },
+  {
+   "id": "experienciah-responsable-communication-et-marketing-rabat-2026-12",
+   "title": "Responsable communication et Marketing",
+   "company": "EXPERIENCIAH",
+   "place": "Rabat",
+   "family": "Marketing",
+   "chances": 53,
+   "why": "Marketing, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=648677120167775309",
+   "source": "Talent.com",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-05",
+   "auto": true
   },
   {
    "id": "innoflex-e-commerce-brand-manager-enia-had-soualem-2026-09",
@@ -1675,21 +1689,6 @@
    "posted": "",
    "first_seen": "2026-11-28",
    "auto": true
-  },
-  {
-   "id": "confidentiel-country-manager-h-f-casablanca-2026-10",
-   "title": "Country Manager (H/F)",
-   "company": "Confidentiel",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 27,
-   "why": "Direction, 10 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-country-manager-hf-recrutement-confidentiel-casablanca-186751.html",
-   "source": "ReKrute",
-   "posted": "2026-10-19",
-   "first_seen": "2026-11-26",
-   "auto": true,
-   "deadline": "2026-12-24"
   }
  ]
 }
