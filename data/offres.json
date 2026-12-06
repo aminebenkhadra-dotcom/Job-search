@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:48:34Z",
+ "updated": "2026-12-06T14:39:54Z",
  "offers": [
   {
    "id": "kitea-head-of-marketing-customer-intelligence-casablanca-2026-09",
@@ -57,20 +57,6 @@
    "country": "Maroc"
   },
   {
-   "id": "b5-flormar-senior-trade-marketing-bouskoura-2026-10",
-   "title": "Senior Trade Marketing Manager",
-   "company": "Flormar · B5 Cosmetics",
-   "place": "Bouskoura",
-   "chances": 70,
-   "why": "Votre métier, niveau senior avec équipe à encadrer. Frein : réseau de boutiques cosmétiques, secteur nouveau pour vous.",
-   "url": "https://www.rekrute.com/offre-emploi-senior-trade-marketing-manager-recrutement-flormar-bouskoura-187149.html",
-   "source": "ReKrute",
-   "posted": "2026-10-05",
-   "first_seen": "2026-10-12",
-   "deadline": "2026-12-05",
-   "country": "Maroc"
-  },
-  {
    "id": "cosmetica-brand-manager-senior-cosmetiques-h-f-casablanca-2026-10",
    "title": "Brand Manager Senior – Cosmétiques (H/F)",
    "company": "Cosmetica · marques de beauté sélectives",
@@ -125,20 +111,6 @@
    "posted": "2026-09-30",
    "source": "Jobzyn",
    "first_seen": "2026-10-30",
-   "country": "Maroc"
-  },
-  {
-   "id": "confidentiel-responsable-marketing-fmcg-casablanca-2026-10",
-   "title": "Responsable Marketing (H/F)",
-   "company": "Confidentiel · marques grand public",
-   "place": "Casablanca",
-   "chances": 65,
-   "why": "Marketing FMCG avec trade et lancements, rattaché à la direction générale. Vous dépassez les 5 à 10 ans demandés.",
-   "url": "https://www.rekrute.com/offre-emploi-responsable-marketing-hf-recrutement-confidentiel-casablanca-187171.html",
-   "source": "ReKrute",
-   "posted": "2026-10-05",
-   "first_seen": "2026-10-12",
-   "deadline": "2026-12-05",
    "country": "Maroc"
   },
   {
@@ -401,6 +373,21 @@
    "posted": "2026-11-05",
    "first_seen": "2026-11-05",
    "auto": true,
+   "country": "Maroc"
+  },
+  {
+   "id": "foods-and-goods-brand-manager-h-f-sales-marketing-bouskoura-2026-11",
+   "title": "Brand Manager (H/F) - Sales & Marketing",
+   "company": "Foods and Goods",
+   "place": "Bouskoura",
+   "chances": 55,
+   "why": "Marque et produit, 1 à 5 ans demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-brand-manager-hf---sales-marketing-recrutement-foods-and-goods-bouskoura-188655.html",
+   "source": "ReKrute",
+   "posted": "2026-11-19",
+   "first_seen": "2026-11-19",
+   "auto": true,
+   "deadline": "2027-01-19",
    "country": "Maroc"
   },
   {

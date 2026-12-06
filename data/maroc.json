@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:48:34Z",
+ "updated": "2026-12-06T14:39:54Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -66,20 +66,6 @@
    "auto": true
   },
   {
-   "id": "b5-flormar-senior-trade-marketing-bouskoura-2026-10",
-   "title": "Senior Trade Marketing Manager",
-   "company": "Flormar · B5 Cosmetics",
-   "place": "Bouskoura",
-   "family": "Trade marketing",
-   "chances": 70,
-   "why": "Votre métier, niveau senior avec équipe à encadrer. Frein : réseau de boutiques cosmétiques, secteur nouveau pour vous.",
-   "url": "https://www.rekrute.com/offre-emploi-senior-trade-marketing-manager-recrutement-flormar-bouskoura-187149.html",
-   "source": "ReKrute",
-   "posted": "2026-10-05",
-   "first_seen": "2026-10-12",
-   "deadline": "2026-12-05"
-  },
-  {
    "id": "cosmetica-brand-manager-senior-cosmetiques-h-f-casablanca-2026-10",
    "title": "Brand Manager Senior – Cosmétiques (H/F)",
    "company": "Cosmetica · marques de beauté sélectives",
@@ -117,20 +103,6 @@
    "posted": "2026-09-30",
    "source": "Jobzyn",
    "first_seen": "2026-10-30"
-  },
-  {
-   "id": "confidentiel-responsable-marketing-fmcg-casablanca-2026-10",
-   "title": "Responsable Marketing (H/F)",
-   "company": "Confidentiel · marques grand public",
-   "place": "Casablanca",
-   "family": "Marketing",
-   "chances": 65,
-   "why": "Marketing FMCG avec trade et lancements, rattaché à la direction générale. Vous dépassez les 5 à 10 ans demandés.",
-   "url": "https://www.rekrute.com/offre-emploi-responsable-marketing-hf-recrutement-confidentiel-casablanca-187171.html",
-   "source": "ReKrute",
-   "posted": "2026-10-05",
-   "first_seen": "2026-10-12",
-   "deadline": "2026-12-05"
   },
   {
    "id": "flormar-brand-manager-casablanca-2026-11",
@@ -725,21 +697,6 @@
    "posted": "2026-10-31",
    "first_seen": "2026-11-01",
    "auto": true
-  },
-  {
-   "id": "auto-nejma-maroc-s-a-responsable-national-des-ventes-byd-casablanca-2026-10",
-   "title": "Responsable National des Ventes BYD",
-   "company": "Auto Nejma Maroc S.A.",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 41,
-   "why": "Direction, 5 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-responsable-national-des-ventes-byd-recrutement-auto-nejma-maroc-s.a.-casablanca-187178.html",
-   "source": "ReKrute",
-   "posted": "2026-10-05",
-   "first_seen": "2026-11-01",
-   "auto": true,
-   "deadline": "2026-12-05"
   },
   {
    "id": "confidentiel-directeur-commercial-casablanca-2026-11",
@@ -1689,6 +1646,50 @@
    "posted": "",
    "first_seen": "2026-11-28",
    "auto": true
+  },
+  {
+   "id": "confidentiel-country-manager-h-f-casablanca-2026-10",
+   "title": "Country Manager (H/F)",
+   "company": "Confidentiel",
+   "place": "Casablanca",
+   "family": "Direction",
+   "chances": 27,
+   "why": "Direction, 10 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-country-manager-hf-recrutement-confidentiel-casablanca-186751.html",
+   "source": "ReKrute",
+   "posted": "2026-10-19",
+   "first_seen": "2026-12-06",
+   "auto": true,
+   "deadline": "2026-12-24"
+  },
+  {
+   "id": "marrakech-responsable-marketing-digital-marrakech-2026-11",
+   "title": "Responsable marketing digital.",
+   "company": "Marrakech",
+   "place": "Marrakech",
+   "family": "Marketing",
+   "chances": 27,
+   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=647686248933950836",
+   "source": "Talent.com",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-06",
+   "auto": true
+  },
+  {
+   "id": "xcdm-maroc-trucks-sales-manager-casablanca-2026-10",
+   "title": "Trucks Sales Manager",
+   "company": "XCDM Maroc",
+   "place": "Casablanca",
+   "family": "Vente & comptes clés",
+   "chances": 26,
+   "why": "Vente et comptes clés, 10 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-trucks-sales-manager-recrutement-xcdm-maroc-casablanca-187483.html",
+   "source": "ReKrute",
+   "posted": "2026-10-13",
+   "first_seen": "2026-12-06",
+   "auto": true,
+   "deadline": "2026-12-13"
   }
  ]
 }
