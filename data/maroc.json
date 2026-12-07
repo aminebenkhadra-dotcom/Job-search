@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:54:45Z",
+ "updated": "2026-12-07T17:29:41Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -458,20 +458,6 @@
    "posted": "2026-09-29",
    "first_seen": "2026-11-29",
    "auto": true
-  },
-  {
-   "id": "metraco-responsable-marketing-et-communication-casablanca-2026-10",
-   "title": "Responsable Marketing et Communication",
-   "company": "Metraco · électroménager",
-   "place": "Casablanca",
-   "family": "Marketing",
-   "chances": 50,
-   "why": "Marque et digital, 8 ans demandés dont un passage en agence : vous les avez. Frein : poste sous votre niveau.",
-   "url": "https://www.rekrute.com/offre-emploi-responsable-marketing-et-communication-recrutement-metraco-casablanca-187231.html",
-   "source": "ReKrute",
-   "posted": "2026-10-06",
-   "first_seen": "2026-10-20",
-   "deadline": "2026-12-06"
   },
   {
    "id": "smollan-morocco-key-account-manager-casablanca-2026-11",
@@ -1374,6 +1360,21 @@
    "auto": true
   },
   {
+   "id": "confidentiel-responsable-communication-marketing-digital-casablanca-2026-12",
+   "title": "Responsable Communication- Marketing Digital (H/F)",
+   "company": "Confidentiel",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 31,
+   "why": "Marketing, 5 à 10 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-responsable-communication--marketing-digital-hf-recrutement-confidentiel-casablanca-189286.html",
+   "source": "ReKrute",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "auto": true,
+   "deadline": "2027-02-07"
+  },
+  {
    "id": "maroc-telecom-senior-manager-marketing-b2b-rabat-2026-10",
    "title": "Senior Manager Marketing B2B",
    "company": "Maroc Telecom",
@@ -1634,6 +1635,21 @@
    "auto": true
   },
   {
+   "id": "flormar-key-account-manager-casablanca-2026-12",
+   "title": "Key Account Manager",
+   "company": "Flormar",
+   "place": "Casablanca",
+   "family": "Vente & comptes clés",
+   "chances": 28,
+   "why": "Vente et comptes clés, 3 à 5 ans demandés. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-key-account-manager-recrutement-flormar-casablanca-189346.html",
+   "source": "ReKrute",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "auto": true,
+   "deadline": "2027-02-07"
+  },
+  {
    "id": "michael-page-cabinet-de-directeur-apres-vente-secteur-automobile-h-f-casablanca-2026-11",
    "title": "Directeur Aprés-vente (secteur automobile) H/F Casablanca",
    "company": "Michael Page · cabinet de recrutement",
@@ -1675,21 +1691,6 @@
    "posted": "2026-11-26",
    "first_seen": "2026-12-06",
    "auto": true
-  },
-  {
-   "id": "xcdm-maroc-trucks-sales-manager-casablanca-2026-10",
-   "title": "Trucks Sales Manager",
-   "company": "XCDM Maroc",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 26,
-   "why": "Vente et comptes clés, 10 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-trucks-sales-manager-recrutement-xcdm-maroc-casablanca-187483.html",
-   "source": "ReKrute",
-   "posted": "2026-10-13",
-   "first_seen": "2026-12-06",
-   "auto": true,
-   "deadline": "2026-12-13"
   }
  ]
 }
