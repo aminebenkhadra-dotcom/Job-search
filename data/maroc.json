@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:29:41Z",
+ "updated": "2026-12-08T17:07:48Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -23,6 +23,21 @@
    "posted": "2026-09-29",
    "first_seen": "2026-11-29",
    "auto": true
+  },
+  {
+   "id": "centrale-danone-senior-brand-manager-h-f-casablanca-2026-12",
+   "title": "Senior Brand manager (H/F)",
+   "company": "Centrale Danone",
+   "place": "Casablanca",
+   "family": "Marque & produit",
+   "chances": 78,
+   "why": "Marque et produit, 10 à 20 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-senior-brand-manager-hf-recrutement-centrale-danone-casablanca-189370.html",
+   "source": "ReKrute",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "auto": true,
+   "deadline": "2027-02-08"
   },
   {
    "id": "ifcar-rtm-kenitra-2026-10",
@@ -49,6 +64,20 @@
    "source": "Talent.com",
    "posted": "2026-11-29",
    "first_seen": "2026-12-03",
+   "auto": true
+  },
+  {
+   "id": "bolton-trade-marketing-specialist-casablanca-2026-12",
+   "title": "Trade Marketing Specialist",
+   "company": "Bolton",
+   "place": "Casablanca",
+   "family": "Trade marketing",
+   "chances": 75,
+   "why": "Trade marketing, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=649608873471121083",
+   "source": "Talent.com",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
    "auto": true
   },
   {
@@ -274,6 +303,21 @@
    "first_seen": "2026-11-25",
    "auto": true,
    "deadline": "2027-01-25"
+  },
+  {
+   "id": "kitea-group-ecommerce-manager-casablanca-2026-12",
+   "title": "Ecommerce Manager",
+   "company": "KITEA Group",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 56,
+   "why": "Marketing, 9 à 10 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-ecommerce-manager-recrutement-kitea-group-casablanca-189409.html",
+   "source": "ReKrute",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "auto": true,
+   "deadline": "2027-02-08"
   },
   {
    "id": "michael-page-cabinet-de-responsable-grands-comptes-marketing-h-f-agadir-2026-10",
@@ -1648,49 +1692,6 @@
    "first_seen": "2026-12-07",
    "auto": true,
    "deadline": "2027-02-07"
-  },
-  {
-   "id": "michael-page-cabinet-de-directeur-apres-vente-secteur-automobile-h-f-casablanca-2026-11",
-   "title": "Directeur Aprés-vente (secteur automobile) H/F Casablanca",
-   "company": "Michael Page · cabinet de recrutement",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 27,
-   "why": "Direction, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/directeur-apres-vente-secteur-automobile-hf-casablanca/ref/jn-112026-7154714",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-11-28",
-   "auto": true
-  },
-  {
-   "id": "confidentiel-country-manager-h-f-casablanca-2026-10",
-   "title": "Country Manager (H/F)",
-   "company": "Confidentiel",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 27,
-   "why": "Direction, 10 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-country-manager-hf-recrutement-confidentiel-casablanca-186751.html",
-   "source": "ReKrute",
-   "posted": "2026-10-19",
-   "first_seen": "2026-12-06",
-   "auto": true,
-   "deadline": "2026-12-24"
-  },
-  {
-   "id": "marrakech-responsable-marketing-digital-marrakech-2026-11",
-   "title": "Responsable marketing digital.",
-   "company": "Marrakech",
-   "place": "Marrakech",
-   "family": "Marketing",
-   "chances": 27,
-   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=647686248933950836",
-   "source": "Talent.com",
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-06",
-   "auto": true
   }
  ]
 }

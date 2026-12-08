@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:29:41Z",
+ "updated": "2026-12-08T17:07:48Z",
  "offers": [
   {
    "id": "kitea-head-of-marketing-customer-intelligence-casablanca-2026-09",
@@ -13,6 +13,21 @@
    "posted": "2026-09-29",
    "first_seen": "2026-11-29",
    "auto": true,
+   "country": "Maroc"
+  },
+  {
+   "id": "centrale-danone-senior-brand-manager-h-f-casablanca-2026-12",
+   "title": "Senior Brand manager (H/F)",
+   "company": "Centrale Danone",
+   "place": "Casablanca",
+   "chances": 78,
+   "why": "Marque et produit, 10 à 20 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-senior-brand-manager-hf-recrutement-centrale-danone-casablanca-189370.html",
+   "source": "ReKrute",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "auto": true,
+   "deadline": "2027-02-08",
    "country": "Maroc"
   },
   {
@@ -39,6 +54,20 @@
    "source": "Talent.com",
    "posted": "2026-11-29",
    "first_seen": "2026-12-03",
+   "auto": true,
+   "country": "Maroc"
+  },
+  {
+   "id": "bolton-trade-marketing-specialist-casablanca-2026-12",
+   "title": "Trade Marketing Specialist",
+   "company": "Bolton",
+   "place": "Casablanca",
+   "chances": 75,
+   "why": "Trade marketing, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=649608873471121083",
+   "source": "Talent.com",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
    "auto": true,
    "country": "Maroc"
   },
@@ -321,6 +350,21 @@
    "country": "Maroc"
   },
   {
+   "id": "kitea-group-ecommerce-manager-casablanca-2026-12",
+   "title": "Ecommerce Manager",
+   "company": "KITEA Group",
+   "place": "Casablanca",
+   "chances": 56,
+   "why": "Marketing, 9 à 10 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-ecommerce-manager-recrutement-kitea-group-casablanca-189409.html",
+   "source": "ReKrute",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "auto": true,
+   "deadline": "2027-02-08",
+   "country": "Maroc"
+  },
+  {
    "id": "michael-page-cabinet-de-responsable-grands-comptes-marketing-h-f-agadir-2026-10",
    "title": "Responsable Grands Comptes & Marketing H/F",
    "company": "Michael Page · industriel FMCG",
@@ -359,35 +403,6 @@
    "posted": "2026-10-08",
    "first_seen": "2026-10-12",
    "deadline": "2027-01-08",
-   "country": "Maroc"
-  },
-  {
-   "id": "tech-first-gulf-marketing-executive-morocco-casablanca-2026-11",
-   "title": "Marketing Executive (Morocco)",
-   "company": "Tech First Gulf",
-   "place": "Casablanca",
-   "chances": 55,
-   "why": "Marketing, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=644634309101944989",
-   "source": "Talent.com",
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-05",
-   "auto": true,
-   "country": "Maroc"
-  },
-  {
-   "id": "foods-and-goods-brand-manager-h-f-sales-marketing-bouskoura-2026-11",
-   "title": "Brand Manager (H/F) - Sales & Marketing",
-   "company": "Foods and Goods",
-   "place": "Bouskoura",
-   "chances": 55,
-   "why": "Marque et produit, 1 à 5 ans demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-brand-manager-hf---sales-marketing-recrutement-foods-and-goods-bouskoura-188655.html",
-   "source": "ReKrute",
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-19",
-   "auto": true,
-   "deadline": "2027-01-19",
    "country": "Maroc"
   },
   {
