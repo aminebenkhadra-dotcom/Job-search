@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:23:23Z",
+ "updated": "2026-12-10T21:17:59Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -448,6 +448,21 @@
    "auto": true
   },
   {
+   "id": "sorec-responsable-des-ventes-h-f-rabat-2026-12",
+   "title": "Responsable Des Ventes (H/F)",
+   "company": "Sorec",
+   "place": "Rabat",
+   "family": "Vente & comptes clés",
+   "chances": 52,
+   "why": "Vente et comptes clés, 10 à 20 ans demandés, univers des jeux, déjà pratiqué. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-responsable-des-ventes-hf-recrutement-sorec-rabat-189487.html",
+   "source": "ReKrute",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "auto": true,
+   "deadline": "2027-02-10"
+  },
+  {
    "id": "innoflex-e-commerce-brand-manager-enia-had-soualem-2026-09",
    "title": "E-commerce & Brand Manager – Enia",
    "company": "Innoflex",
@@ -587,6 +602,20 @@
    "source": "Talent.com",
    "posted": "2026-12-03",
    "first_seen": "2026-12-04",
+   "auto": true
+  },
+  {
+   "id": "plutus21-marketing-automation-manager-casablanca-2026-12",
+   "title": "Marketing Automation Manager",
+   "company": "Plutus21",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 49,
+   "why": "Marketing. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=575371681191636552",
+   "source": "Talent.com",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
    "auto": true
   },
   {
@@ -1581,20 +1610,6 @@
    "auto": true
   },
   {
-   "id": "michael-page-cabinet-de-directeur-general-h-f-secteur-btp-casablanca-2026-10",
-   "title": "Directeur Général H/F (Secteur BTP)",
-   "company": "Michael Page · cabinet de recrutement",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 29,
-   "why": "Direction, 15 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/directeur-g%C3%A9n%C3%A9ral-hf-secteur-btp-casablanca/ref/jn-102026-7125657",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-11-10",
-   "auto": true
-  },
-  {
    "id": "intelcia-digital-marketing-specialist-1-1-casablanca-2026-10",
    "title": "DIGITAL MARKETING SPECIALIST 1 1",
    "company": "Intelcia",
@@ -1677,21 +1692,6 @@
    "posted": "2026-11-13",
    "first_seen": "2026-11-13",
    "auto": true
-  },
-  {
-   "id": "flormar-key-account-manager-casablanca-2026-12",
-   "title": "Key Account Manager",
-   "company": "Flormar",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 28,
-   "why": "Vente et comptes clés, 3 à 5 ans demandés. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-key-account-manager-recrutement-flormar-casablanca-189346.html",
-   "source": "ReKrute",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-07",
-   "auto": true,
-   "deadline": "2027-02-07"
   }
  ]
 }
