@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:17:59Z",
+ "updated": "2026-12-11T22:21:31Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -1209,20 +1209,6 @@
    "auto": true
   },
   {
-   "id": "glovo-account-manager-morocco-casablanca-2026-11",
-   "title": "Account Manager Morocco",
-   "company": "Glovo",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 34,
-   "why": "Vente et comptes clés. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=647782996939844385",
-   "source": "Talent.com",
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "auto": true
-  },
-  {
    "id": "bank-of-africa-marketing-manager-mre-casablanca-2026-09",
    "title": "Marketing Manager MRE",
    "company": "BANK OF AFRICA",
@@ -1691,6 +1677,20 @@
    "source": "Talent.com",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13",
+   "auto": true
+  },
+  {
+   "id": "red-tic-consultant-salesforce-marketing-cloud-omnist-casablanca-2026-12",
+   "title": "Consultant Salesforce Marketing Cloud & OmniStudio",
+   "company": "RED TIC",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 29,
+   "why": "Marketing, 6 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=649939178272131586",
+   "source": "Talent.com",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
    "auto": true
   }
  ]
