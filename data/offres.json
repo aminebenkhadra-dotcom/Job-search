@@ -1,18 +1,19 @@
 {
- "updated": "2026-12-13T20:18:36Z",
+ "updated": "2026-12-14T23:20:16Z",
  "offers": [
   {
-   "id": "kitea-head-of-marketing-customer-intelligence-casablanca-2026-09",
-   "title": "Head Of Marketing & Customer Intelligence",
-   "company": "KITEA",
-   "place": "Casablanca",
+   "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
+   "title": "Senior Trade Marketing Manager",
+   "company": "Flormar",
+   "place": "Bouskoura",
    "chances": 80,
-   "why": "Marketing, 10 ans minimum demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/head-of-marketing-customer-intelligence-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-09-29",
-   "first_seen": "2026-11-29",
+   "why": "Trade marketing, 5 à 10 ans demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-senior-trade-marketing-manager-recrutement-flormar-bouskoura-189603.html",
+   "source": "ReKrute",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
    "auto": true,
+   "deadline": "2027-02-14",
    "country": "Maroc"
   },
   {
@@ -275,20 +276,6 @@
    "country": "Maroc"
   },
   {
-   "id": "kitea-category-manager-casablanca-2026-09",
-   "title": "Category Manager",
-   "company": "KITEA",
-   "place": "Casablanca",
-   "chances": 58,
-   "why": "Category management, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/category-manager-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-09-29",
-   "first_seen": "2026-11-29",
-   "auto": true,
-   "country": "Maroc"
-  },
-  {
    "id": "michael-page-cabinet-de-category-manager-buyer-h-f-casablanca-2025-12",
    "title": "Category Manager / Buyer (H/F)",
    "company": "Michael Page · cabinet de recrutement",
@@ -378,20 +365,6 @@
    "country": "Maroc"
   },
   {
-   "id": "innoflex-responsable-marketing-et-digital-casablanca-2026-09",
-   "title": "Responsable Marketing et Digital",
-   "company": "Innoflex",
-   "place": "Casablanca",
-   "chances": 55,
-   "why": "Marketing, 3 ans minimum demandés, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/innoflex/jobs/responsable-marketing-et-digital-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-09-29",
-   "first_seen": "2026-11-29",
-   "auto": true,
-   "country": "Maroc"
-  },
-  {
    "id": "maymana-directeur-commercial-rabat-2026-10",
    "title": "Directeur Commercial (H/F)",
    "company": "Maymana · maison premium, pâtisserie et traiteur",
@@ -403,6 +376,35 @@
    "posted": "2026-10-08",
    "first_seen": "2026-10-12",
    "deadline": "2027-01-08",
+   "country": "Maroc"
+  },
+  {
+   "id": "tech-first-gulf-marketing-executive-morocco-casablanca-2026-11",
+   "title": "Marketing Executive (Morocco)",
+   "company": "Tech First Gulf",
+   "place": "Casablanca",
+   "chances": 55,
+   "why": "Marketing, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=644634309101944989",
+   "source": "Talent.com",
+   "posted": "2026-11-05",
+   "first_seen": "2026-11-05",
+   "auto": true,
+   "country": "Maroc"
+  },
+  {
+   "id": "foods-and-goods-brand-manager-h-f-sales-marketing-bouskoura-2026-11",
+   "title": "Brand Manager (H/F) - Sales & Marketing",
+   "company": "Foods and Goods",
+   "place": "Bouskoura",
+   "chances": 55,
+   "why": "Marque et produit, 1 à 5 ans demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-brand-manager-hf---sales-marketing-recrutement-foods-and-goods-bouskoura-188655.html",
+   "source": "ReKrute",
+   "posted": "2026-11-19",
+   "first_seen": "2026-11-19",
+   "auto": true,
+   "deadline": "2027-01-19",
    "country": "Maroc"
   },
   {

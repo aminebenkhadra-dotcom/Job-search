@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:18:36Z",
+ "updated": "2026-12-14T23:20:16Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -23,6 +23,21 @@
    "posted": "2026-09-29",
    "first_seen": "2026-11-29",
    "auto": true
+  },
+  {
+   "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
+   "title": "Senior Trade Marketing Manager",
+   "company": "Flormar",
+   "place": "Bouskoura",
+   "family": "Trade marketing",
+   "chances": 80,
+   "why": "Trade marketing, 5 à 10 ans demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-senior-trade-marketing-manager-recrutement-flormar-bouskoura-189603.html",
+   "source": "ReKrute",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "auto": true,
+   "deadline": "2027-02-14"
   },
   {
    "id": "centrale-danone-senior-brand-manager-h-f-casablanca-2026-12",
@@ -1057,19 +1072,6 @@
    "auto": true
   },
   {
-   "id": "cosmomaroc-responsable-marketing-foxyfox-fes-2026-09",
-   "title": "Responsable Marketing · marque de cosmétique FoxyFox",
-   "company": "Cosmomaroc",
-   "place": "Fès",
-   "family": "Marketing",
-   "chances": 35,
-   "why": "Marketing d'une marque grand public. Freins : poste à Fès, secteur cosmétique. Estimation d'après l'intitulé seul.",
-   "url": "https://to.indeed.com/aadwwfxxzy8x",
-   "source": "Indeed",
-   "posted": "2026-09-14",
-   "first_seen": "2026-10-12"
-  },
-  {
    "id": "alya-pay-growth-marketing-manager-casablanca-2026-09",
    "title": "Growth Marketing Manager",
    "company": "ALYA PAY",
@@ -1347,6 +1349,20 @@
    "source": "Talent.com",
    "posted": "2026-12-03",
    "first_seen": "2026-12-03",
+   "auto": true
+  },
+  {
+   "id": "laboratoire-pharmaceutiq-chef-de-produit-versalya-had-soualem-2026-12",
+   "title": "Chef de produit Versalya",
+   "company": "Laboratoire Pharmaceutique Iberma",
+   "place": "Had Soualem",
+   "family": "Marque & produit",
+   "chances": 33,
+   "why": "Marque et produit, 2 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/laboratoire-pharmaceutique-iberma-/jobs/chef-de-produit-versalya-had-soualem",
+   "source": "Jobzyn",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
    "auto": true
   },
   {
@@ -1678,20 +1694,6 @@
    "source": "Talent.com",
    "posted": "2026-11-11",
    "first_seen": "2026-11-11",
-   "auto": true
-  },
-  {
-   "id": "ribatis-marketing-and-communication-officer-casablanca-2026-11",
-   "title": "MARKETING AND COMMUNICATION OFFICER",
-   "company": "RIBATIS",
-   "place": "Casablanca",
-   "family": "Marketing",
-   "chances": 29,
-   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=547574113896835344",
-   "source": "Talent.com",
-   "posted": "2026-11-13",
-   "first_seen": "2026-11-13",
    "auto": true
   }
  ]
