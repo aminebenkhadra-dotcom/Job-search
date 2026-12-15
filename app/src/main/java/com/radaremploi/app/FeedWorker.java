@@ -38,28 +38,24 @@ public class FeedWorker extends Worker {
     boolean strongOn = prefs.getBoolean("notif_fortes", true);
     String others = prefs.getString("notif_autres", "discretes");  // son | discretes | aucune
     Set<String> announced = new HashSet<>();
-    List<String> strong = new ArrayList<>();
-    List<String> feed = new ArrayList<>();
-    List<String> maroc = new ArrayList<>();
-    List<String> nord = new ArrayList<>();
+    List<String[]> strong = new ArrayList<>();
+    List<String[]> feed = new ArrayList<>();
+    List<String[]> maroc = new ArrayList<>();
+    List<String[]> nord = new ArrayList<>();
     check(ctx, "offres.json", "feed_seen", 0, announced, strong, feed);
     check(ctx, "nordiques.json", "nord_seen", NORD_MIN, announced, strong, nord);
     check(ctx, "maroc.json", "maroc_seen", MAROC_MIN, announced, strong, maroc);
     if (strongOn && !strong.isEmpty()) {
-      String first = strong.get(0);
-      String title = strong.size() == 1
-          ? "Offre à " + first.substring(0, first.indexOf(" %")) + " % : " + first.split(" · ")[1]
-          : strong.size() + " offres à 75 % et plus";
-      AlertWorker.notify(ctx, strong, 5, "feed", title, AlertWorker.CH_STRONG);
+      AlertWorker.notifyOffers(ctx, strong, 5, "feed", strong.size() + " offres à 75 % et plus", AlertWorker.CH_STRONG);
     }
     if (!"aucune".equals(others)) {
       String channel = "son".equals(others) ? AlertWorker.CHANNEL : AlertWorker.CH_QUIET;
       int n = feed.size();
-      if (n > 0) AlertWorker.notify(ctx, feed, 2, "feed", n == 1 ? "1 nouvelle offre pour vous" : n + " nouvelles offres pour vous", channel);
+      if (n > 0) AlertWorker.notifyOffers(ctx, feed, 2, "feed", n + " nouvelles offres pour vous", channel);
       n = nord.size();
-      if (n > 0) AlertWorker.notify(ctx, nord, 6, "maroc", n == 1 ? "1 nouvelle offre dans les pays nordiques" : n + " nouvelles offres dans les pays nordiques", channel);
+      if (n > 0) AlertWorker.notifyOffers(ctx, nord, 6, "maroc", n + " nouvelles offres dans les pays nordiques", channel);
       n = maroc.size();
-      if (n > 0) AlertWorker.notify(ctx, maroc, 3, "maroc", n == 1 ? "1 nouvelle offre au Maroc" : n + " nouvelles offres au Maroc", channel);
+      if (n > 0) AlertWorker.notifyOffers(ctx, maroc, 3, "maroc", n + " nouvelles offres au Maroc", channel);
     }
     if (prefs.getBoolean("notif_relances", true)) remind(ctx);
     return Result.success();
@@ -67,10 +63,9 @@ public class FeedWorker extends Worker {
 
   /** Notification d'essai, depuis les réglages. */
   static void test(Context ctx) {
-    List<String> l = new ArrayList<>();
-    l.add("80 % · Trade Marketing Manager · Casablanca");
-    l.add("Exemple : voici à quoi ressemble une alerte « fortes chances ».");
-    AlertWorker.notify(ctx, l, 9, "feed", "Test : offre à 80 %", AlertWorker.CH_STRONG);
+    List<String[]> l = new ArrayList<>();
+    l.add(new String[]{"", "Test : offre à 80 % · Trade Marketing Manager", "Exemple : la toucher ouvre directement l'offre dans l'appli."});
+    AlertWorker.notifyOffers(ctx, l, 9, "feed", "Test", AlertWorker.CH_STRONG);
   }
 
   /** Candidatures sans réponse : rappel 7 jours après l'envoi, puis 10 jours après une relance. Une seule fois chacune. */
@@ -117,7 +112,7 @@ public class FeedWorker extends Worker {
    * Les offres à 75 % et plus vont dans « strong », les autres (à partir de minChances) dans « others ».
    */
   private void check(Context ctx, String file, String key, int minChances, Set<String> announced,
-      List<String> strong, List<String> others) {
+      List<String[]> strong, List<String[]> others) {
     try {
       Net.Reply r = Net.call("GET", BASE + file, null, null);
       if (r.status != 200) return;
@@ -138,9 +133,11 @@ public class FeedWorker extends Worker {
         int chances = o.optInt("chances");
         if (first || announced.contains(id) || chances < minChances) continue;
         announced.add(id);
-        String line = chances + " % · " + title + " · " + o.optString("place");
-        if (chances >= STRONG) strong.add(line);
-        else others.add(line);
+        String place = o.optString("place");
+        String company = o.optString("company").split(" · ")[0];
+        String[] item = {id, chances + " % · " + title, (company.isEmpty() ? "" : company) + (company.isEmpty() || place.isEmpty() ? "" : " · ") + place};
+        if (chances >= STRONG) strong.add(item);
+        else others.add(item);
       }
       if (seen.size() > 3000) seen = new HashSet<>(new ArrayList<>(seen).subList(0, 1500));
       prefs.edit().putStringSet(key, seen).apply();

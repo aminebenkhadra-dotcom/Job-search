@@ -162,8 +162,10 @@ public class MainActivity extends Activity {
     }
   }
 
-  /** Onglet demandé par une notification ("#maroc"), ou rien. */
+  /** Offre ("#offre/<id>") ou onglet ("#maroc") demandé par une notification, ou rien. */
   private static String tabHash(Intent intent) {
+    String offer = intent == null ? null : intent.getStringExtra("offer");
+    if (offer != null && offer.matches("[A-Za-z0-9._-]{1,120}")) return "#offre/" + offer;
     String tab = intent == null ? null : intent.getStringExtra("tab");
     return tab != null && tab.matches("[a-z]{1,12}") ? "#" + tab : "";
   }
@@ -172,7 +174,8 @@ public class MainActivity extends Activity {
   protected void onNewIntent(Intent intent) {
     super.onNewIntent(intent);
     String hash = tabHash(intent);
-    if (!hash.isEmpty()) web.evaluateJavascript("window.__tab&&window.__tab('" + hash.substring(1) + "')", null);
+    if (hash.startsWith("#offre/")) web.evaluateJavascript("window.__offer&&window.__offer('" + hash.substring(7) + "')", null);
+    else if (!hash.isEmpty()) web.evaluateJavascript("window.__tab&&window.__tab('" + hash.substring(1) + "')", null);
     receive(intent);
   }
 

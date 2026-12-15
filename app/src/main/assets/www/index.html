@@ -1152,7 +1152,7 @@ function showTab(name){
   window.scrollTo(0,0);
 }
 window.__tab=showTab;
-window.addEventListener("hashchange",function(){var h=(location.hash||"").replace("#","");if(h)showTab(h);});
+window.addEventListener("hashchange",function(){var h=(location.hash||"").replace("#","");if(/^offre\//.test(h))return goOffer(h.slice(6));if(h)showTab(h);});
 TABS.forEach(function(t){$("tabbtn-"+t).addEventListener("click",function(){showTab(t);});});
 
 /* ---------- evaluated lists read from the repository: the selection and the Moroccan market ---------- */
@@ -1183,6 +1183,7 @@ function makeList(name,file,render,tab){
     render(L);
     L.newCount=L.offers.filter(function(o){return o.isNew;}).length;tabBadge(L.tab);
     if(!cached&&TAB===L.tab)L.opened();
+    tryPendingOffer();
   }
   /* the offers count as seen once their tab has been shown with fresh data */
   L.opened=function(){
@@ -1517,6 +1518,67 @@ function mailRow(getSubject,getBody,lang){
 function autosize(ta){
   function fit(){ta.style.height="auto";ta.style.height=(ta.scrollHeight+2)+"px";}
   ta.addEventListener("input",fit);requestAnimationFrame(fit);
+}
+/* offre ouverte depuis une notification : #offre/<id> */
+var PENDING_OFFER="";
+function findOffer(id){
+  var order=["feed","maroc","nord"];
+  for(var i=0;i<order.length;i++){
+    var L=LISTS[order[i]];if(!L)continue;
+    for(var j=0;j<L.offers.length;j++)if(L.offers[j].id===id)return {o:L.offers[j],L:L};
+  }
+  return null;
+}
+function goOffer(id){
+  id=String(id||"");
+  try{id=decodeURIComponent(id);}catch(e){}
+  if(!/^[A-Za-z0-9._-]{1,120}$/.test(id))return;
+  PENDING_OFFER=id;
+  try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+  tryPendingOffer();
+}
+window.__offer=goOffer;
+function tryPendingOffer(){
+  if(!PENDING_OFFER)return;
+  var f=findOffer(PENDING_OFFER);
+  if(f){
+    PENDING_OFFER="";
+    var o=f.o;
+    if(f.L.tab==="maroc"&&!ONLY_MA){var cc=f.L.name==="maroc"?"MA":o.cc;if(cc&&COUNTRIES[cc]&&M.cc!==cc){M.cc=cc;M.fam="";M.shown=20;renderMarket();renderMarketLinks();}}
+    showTab(f.L.tab);
+    openOffer(o);
+    return;
+  }
+  /* toutes les listes sont chargées et l'offre n'y est plus */
+  if(["feed","maroc","nord"].every(function(k){return LISTS[k]&&(LISTS[k].loaded||LISTS[k].error);})){
+    PENDING_OFFER="";showTab("feed");toast("Cette offre n'est plus en ligne");
+  }
+}
+function openOffer(o){
+  SHEET.offer=o;
+  var box=el("div",{class:"steps"}),info=el("section",{class:"st"});
+  if(o.why)info.append(el("p",{text:nb(o.why)}));
+  var tags=el("div",{class:"row"});
+  if(o.isNew)tags.append(el("span",{class:"tag new",text:"Nouveau"}));
+  if(o.lang==="en")tags.append(el("span",{class:"tag ok",text:"Annonce en anglais"}));
+  else if(o.langReq)tags.append(el("span",{class:"tag warn",text:"Langue locale exigée"}));
+  if(o.deadline){
+    var left=Math.ceil((o.deadline+864e5-Date.now())/864e5);
+    tags.append(el("span",{class:"tag"+(left<=7?" warn":""),text:left<=0?"Candidatures closes":"Clôture le "+new Date(o.deadline).toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}));
+  }
+  var a=age(o.posted);
+  if(a||o.via)tags.append(el("span",{class:"small muted",text:[a,o.via?"via "+o.via:""].filter(Boolean).join(" · ")}));
+  if(tags.childNodes.length)info.append(tags);
+  var acts=el("div",{class:"acts"});
+  if(o.url){
+    acts.append(el("button",{class:"btn primary wide",type:"button",text:"Voir l'annonce complète ↗",onclick:function(){openUrl(o.url);}}));
+    var ap=appOf(o.id);
+    if(ap)acts.append(el("span",{class:"tag done",text:"✓ Postulé le "+fmtDate(ap.sent)}));
+    else acts.append(el("button",{class:"btn go wide",type:"button",text:"Postuler",onclick:function(){openApply(o);}}));
+  }
+  info.append(acts);
+  box.append(info);
+  openSheet(cleanTitle(o.title),metaOf(o),o.score,box);
 }
 function openApply(o){
   SHEET.offer=o;
@@ -1876,7 +1938,9 @@ if(ONLY_MA){
 loadKit();loadApps();syncApps();renderKit();renderApps();renderAlertLine();loadConseils();
 loadKeys();$("keys").hidden=true;
 renderRegions();renderKeys();renderAlerts();render();renderMarketLinks();
-showTab((location.hash||"").replace("#","")||store("radar.onglet")||"feed");
+var H0=(location.hash||"").replace("#","");
+showTab(/^offre\//.test(H0)?"feed":H0||store("radar.onglet")||"feed");
+if(/^offre\//.test(H0))goOffer(H0.slice(6));
 LISTS.feed.load();LISTS.nord.load();LISTS.maroc.load();
 try{if(has("notice"))toast(String(window.Android.notice()||""));}catch(e){}
 })();

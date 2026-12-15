@@ -103,6 +103,88 @@ public class AlertWorker extends Worker {
     notify(ctx, fresh, notifId, tab, title, CHANNEL);
   }
 
+  /** Au-delà, les offres restantes ne sont visibles que dans le résumé du groupe. */
+  private static final int MAX_PER_OFFER = 8;
+
+  /**
+   * Une notification par offre (id, titre, entreprise · lieu) : la toucher ouvre directement cette offre.
+   * Plusieurs offres sont regroupées sous un résumé qui, lui, ouvre l'onglet.
+   */
+  static void notifyOffers(Context ctx, List<String[]> offers, int groupId, String tab, String groupTitle, String channel) {
+    if (offers.isEmpty()) return;
+    NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
+    if (nm == null) return;
+    ensureChannel(nm, channel);
+    String group = "offres-" + groupId;
+    boolean grouped = offers.size() > 1;
+    for (int i = 0; i < offers.size() && i < MAX_PER_OFFER; i++) {
+      String[] o = offers.get(i);
+      String id = o[0];
+      int nid = id.isEmpty() ? groupId : 1000 + (id.hashCode() & 0x7ffff);
+      Intent open = new Intent(ctx, MainActivity.class);
+      open.putExtra("tab", tab);
+      if (!id.isEmpty()) open.putExtra("offer", id);
+      open.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+      PendingIntent pi = PendingIntent.getActivity(ctx, nid, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+      Notification.Builder b = builder(ctx, channel)
+          .setContentTitle(o[1])
+          .setContentText(o[2])
+          .setContentIntent(pi)
+          .setAutoCancel(true);
+      if (grouped) {
+        b.setGroup(group);
+        if (Build.VERSION.SDK_INT >= 26) b.setGroupAlertBehavior(Notification.GROUP_ALERT_SUMMARY);
+      }
+      post(nm, nid, b);
+    }
+    if (!grouped) return;
+    Intent open = new Intent(ctx, MainActivity.class);
+    open.putExtra("tab", tab);
+    open.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+    PendingIntent pi = PendingIntent.getActivity(ctx, groupId, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+    Notification.InboxStyle inbox = new Notification.InboxStyle();
+    for (int i = 0; i < offers.size() && i < 5; i++) inbox.addLine(offers.get(i)[1]);
+    if (offers.size() > MAX_PER_OFFER) inbox.setSummaryText("Les autres sont dans l'appli");
+    Notification.Builder s = builder(ctx, channel)
+        .setContentTitle(groupTitle)
+        .setContentText(offers.get(0)[1])
+        .setStyle(inbox)
+        .setGroup(group)
+        .setGroupSummary(true)
+        .setContentIntent(pi)
+        .setAutoCancel(true);
+    if (Build.VERSION.SDK_INT >= 26) s.setGroupAlertBehavior(Notification.GROUP_ALERT_SUMMARY);
+    post(nm, groupId, s);
+  }
+
+  private static void ensureChannel(NotificationManager nm, String channel) {
+    if (Build.VERSION.SDK_INT < 26) return;
+    if (CH_STRONG.equals(channel)) {
+      nm.createNotificationChannel(new NotificationChannel(CH_STRONG, "Offres à 75 % et plus", NotificationManager.IMPORTANCE_HIGH));
+    } else if (CH_QUIET.equals(channel)) {
+      nm.createNotificationChannel(new NotificationChannel(CH_QUIET, "Autres offres (discrètes)", NotificationManager.IMPORTANCE_LOW));
+    } else {
+      nm.createNotificationChannel(new NotificationChannel(CHANNEL, "Nouvelles offres", NotificationManager.IMPORTANCE_DEFAULT));
+    }
+  }
+
+  private static Notification.Builder builder(Context ctx, String channel) {
+    Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(ctx, channel) : new Notification.Builder(ctx);
+    if (Build.VERSION.SDK_INT < 26) {
+      if (CH_STRONG.equals(channel)) b.setPriority(Notification.PRIORITY_HIGH).setDefaults(Notification.DEFAULT_ALL);
+      else if (CH_QUIET.equals(channel)) b.setPriority(Notification.PRIORITY_LOW);
+    }
+    return b.setSmallIcon(android.R.drawable.ic_menu_search);
+  }
+
+  private static void post(NotificationManager nm, int id, Notification.Builder b) {
+    try {
+      nm.notify(id, b.build());
+    } catch (SecurityException e) {
+      /* notifications refusées par l'utilisateur */
+    }
+  }
+
   /** Affiche une notification (titre, puis jusqu'à 5 lignes) qui ouvre l'appli sur l'onglet indiqué. */
   static void notify(Context ctx, List<String> fresh, int notifId, String tab, String title, String channel) {
     if (fresh.isEmpty()) return;
