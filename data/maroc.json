@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:20:16Z",
+ "updated": "2026-12-16T01:30:13Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -774,6 +774,21 @@
    "deadline": "2027-02-03"
   },
   {
+   "id": "groupe-label-vie-carrefo-coach-deploiement-e-commerce-casablanca-2026-12",
+   "title": "Coach & Déploiement E-commerce",
+   "company": "Groupe Label'Vie - Carrefour",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 43,
+   "why": "Marketing, 5 ans minimum demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-coach-deploiement-e-commerce-recrutement-groupe-labelvie---carrefour-casablanca-189668.html",
+   "source": "ReKrute",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "auto": true,
+   "deadline": "2027-02-15"
+  },
+  {
    "id": "ds-smith-responsable-commercial-region-sud-agadir-2026-10",
    "title": "Responsable commercial - Région Sud",
    "company": "DS Smith",
@@ -1391,20 +1406,6 @@
    "source": "Jobzyn",
    "posted": "",
    "first_seen": "2026-11-04",
-   "auto": true
-  },
-  {
-   "id": "michael-page-cabinet-de-head-of-sales-africa-h-f-solutions-de-securi-casablanca-2026-10",
-   "title": "Head of Sales Africa H/F (Solutions de Sécurité)",
-   "company": "Michael Page · cabinet de recrutement",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 31,
-   "why": "Direction, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/head-sales-africa-hf-solutions-de-securite-casablanca/ref/jn-102026-7116982",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-11-28",
    "auto": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:20:16Z",
+ "updated": "2026-12-16T01:34:38Z",
  "offers": [
   {
    "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
@@ -118,32 +118,6 @@
    "deadline": "2026-12-25"
   },
   {
-   "id": "innoflex-responsable-commercial-hospitality-gms-et-gr-had-soualem-2026-10",
-   "title": "Responsable Commercial Hospitality, GMS et Grands Comptes",
-   "company": "Innoflex · literie",
-   "place": "Had Soualem",
-   "chances": 65,
-   "why": "Hôtels, GMS et grands comptes pour un fabricant de literie, 10 ans demandés : vos canaux et un secteur que vous connaissez.",
-   "url": "https://www.jobzyn.com/fr/companies/innoflex/jobs/responsable-commercial-hospitality-gms-et-grand-compte-had-soualem",
-   "posted": "2026-09-30",
-   "source": "Jobzyn",
-   "first_seen": "2026-10-30",
-   "country": "Maroc"
-  },
-  {
-   "id": "maghreb-industries-responsable-marketing-casablanca-2026-10",
-   "title": "Responsable Marketing",
-   "company": "Maghreb Industries · confiserie",
-   "place": "Casablanca",
-   "chances": 65,
-   "why": "Grande consommation : trade marketing, lancements, packagings, terrain. Frein : 3 à 5 ans demandés, vous êtes plus senior.",
-   "url": "https://www.jobzyn.com/fr/companies/Maghreb-Industries/jobs/responsable-marketing-casablanca",
-   "posted": "2026-09-30",
-   "source": "Jobzyn",
-   "first_seen": "2026-10-30",
-   "country": "Maroc"
-  },
-  {
    "id": "flormar-brand-manager-casablanca-2026-11",
    "title": "Brand Manager",
    "company": "Flormar",
@@ -202,6 +176,24 @@
    "country": "Maroc"
   },
   {
+   "id": "se-table-love-ab-e-commerce-stockroom-manager-2026-12",
+   "title": "E-commerce & Stockroom Manager",
+   "company": "Table love AB",
+   "place": "STOCKHOLM",
+   "country": "Suède",
+   "cc": "SE",
+   "family": "Marketing",
+   "chances": 63,
+   "why": "Marketing, annonce en anglais, votre atout : français, arabe, Afrique ou MENA. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31825884",
+   "source": "Platsbanken",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-16",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2026-12-17"
+  },
+  {
    "id": "dk-arla-foods-amba-brand-manager-mypc-copenhagen-2026-11",
    "title": "Brand Manager MYPC - Copenhagen",
    "company": "Arla Foods amba",
@@ -218,6 +210,24 @@
    "lang": "en",
    "auto": true,
    "deadline": "2026-12-21"
+  },
+  {
+   "id": "dk-arla-foods-amba-global-brand-manager-lurpak-r-viby-denmark-2026-12",
+   "title": "Global Brand Manager, Lurpak(R) - Viby, Denmark",
+   "company": "Arla Foods amba",
+   "place": "Viby J",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Marque & produit",
+   "chances": 61,
+   "why": "Marque et produit, annonce en anglais, grande consommation, votre secteur. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1722241",
+   "source": "Jobindex",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-16",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-01"
   },
   {
    "id": "jobzyn-confidential-directeur-trice-marque-et-communication-casablanca-2026-11",
@@ -408,24 +418,6 @@
    "country": "Maroc"
   },
   {
-   "id": "dk-whiteaway-group-senior-category-buyer-2026-11",
-   "title": "Senior Category Buyer",
-   "company": "Whiteaway Group",
-   "place": "Aarhus N",
-   "country": "Danemark",
-   "cc": "DK",
-   "family": "Category",
-   "chances": 54,
-   "why": "Category management, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
-   "url": "https://www.jobindex.dk/vis-job/h1716699",
-   "source": "Jobindex",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-17",
-   "lang": "en",
-   "auto": true,
-   "deadline": "2026-12-14"
-  },
-  {
    "id": "se-h-m-hennes-mauritz-gbc-a-continent-marketing-lead-2026-12",
    "title": "Continent Marketing Lead",
    "company": "H & M Hennes & Mauritz GBC AB",
@@ -444,6 +436,24 @@
    "deadline": "2027-01-02"
   },
   {
+   "id": "dk-dhl-global-forwarding-ofr-export-freight-forwarder-2026-12",
+   "title": "OFR Export Freight Forwarder",
+   "company": "DHL Global Forwarding",
+   "place": "Vejle",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Export",
+   "chances": 53,
+   "why": "Export et international, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1722957",
+   "source": "Jobindex",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-16",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2026-12-22"
+  },
+  {
    "id": "dk-lego-system-a-s-trade-and-shopper-marketing-manager-2026-11",
    "title": "Trade and Shopper Marketing Manager",
    "company": "LEGO System A/S",
@@ -460,6 +470,42 @@
    "lang": "",
    "auto": true,
    "deadline": "2027-01-17"
+  },
+  {
+   "id": "dk-selected-e-commerce-director-2026-12",
+   "title": "E-commerce Director",
+   "company": "SELECTED",
+   "place": "Brande",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Marketing",
+   "chances": 52,
+   "why": "Marketing, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1722616",
+   "source": "Jobindex",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-16",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-04"
+  },
+  {
+   "id": "dk-semco-maritime-a-s-director-digital-enterprise-transformation-2026-12",
+   "title": "Director, Digital Enterprise Transformation",
+   "company": "Semco Maritime A/S",
+   "place": "Esbjerg",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Marketing",
+   "chances": 52,
+   "why": "Marketing, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1723244",
+   "source": "Jobindex",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-16",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2026-12-22"
   },
   {
    "id": "dk-hth-product-manager-for-invita-2026-12",
@@ -570,6 +616,24 @@
    "deadline": "2026-12-31"
   },
   {
+   "id": "dk-novo-assoc-category-lead-2026-12",
+   "title": "Assoc Category Lead",
+   "company": "Novo",
+   "place": "Høje Taastrup",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Category",
+   "chances": 49,
+   "why": "Category management. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/r14152298",
+   "source": "Jobindex",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-16",
+   "lang": "",
+   "auto": true,
+   "deadline": "2027-02-11"
+  },
+  {
    "id": "dk-simcorp-a-s-head-of-global-commercial-2026-11",
    "title": "Head of Global Commercial",
    "company": "SimCorp A/S",
@@ -607,40 +671,22 @@
    "deadline": "2026-12-31"
   },
   {
-   "id": "dk-grundfos-a-s-digital-marketing-manager-2026-11",
-   "title": "Digital Marketing Manager",
-   "company": "Grundfos A/S",
-   "place": "Bjerringbro and hybrid",
+   "id": "dk-venteus-aps-commercial-director-2026-12",
+   "title": "Commercial Director",
+   "company": "Venteus ApS",
+   "place": "Nordhavn",
    "country": "Danemark",
    "cc": "DK",
-   "family": "Marketing",
-   "chances": 47,
-   "why": "Marketing, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
-   "url": "https://www.jobindex.dk/vis-job/h1717655",
+   "family": "Direction",
+   "chances": 48,
+   "why": "Direction, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1724057",
    "source": "Jobindex",
-   "posted": "2026-11-18",
-   "first_seen": "2026-11-24",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-16",
    "lang": "en",
    "auto": true,
-   "deadline": "2026-12-15"
-  },
-  {
-   "id": "dk-asmodee-nordics-a-s-account-manager-finland-2026-11",
-   "title": "Account Manager - Finland",
-   "company": "Asmodee Nordics A/S",
-   "place": "Hvidovre",
-   "country": "Danemark",
-   "cc": "DK",
-   "family": "Vente & comptes clés",
-   "chances": 47,
-   "why": "Vente et comptes clés, annonce en anglais, grande consommation, votre secteur. Estimation automatique, permis de travail à prévoir.",
-   "url": "https://www.jobindex.dk/vis-job/h1717989",
-   "source": "Jobindex",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "lang": "en",
-   "auto": true,
-   "deadline": "2026-12-15"
+   "deadline": "2026-12-31"
   },
   {
    "id": "dk-mk-vejle-camille-brinch-jewellery-is-looking-for-a-he-2026-11",
@@ -695,6 +741,24 @@
    "lang": "en",
    "auto": true,
    "deadline": "2026-12-28"
+  },
+  {
+   "id": "no-leon-bianca-as-independent-sales-person-2026-12",
+   "title": "Independent Sales Person",
+   "company": "León Bianca As",
+   "place": "?",
+   "country": "Norvège",
+   "cc": "NO",
+   "family": "Vente & comptes clés",
+   "chances": 47,
+   "why": "Vente et comptes clés, annonce en anglais, grande consommation, votre secteur. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/96e0ba02-8b1e-437f-8199-8d7de5a54223",
+   "source": "NAV",
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-16",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-03"
   },
   {
    "id": "se-incluso-ab-hands-on-marketing-project-manager-2026-11",
@@ -803,42 +867,6 @@
    "lang": "en",
    "auto": true,
    "deadline": "2026-12-30"
-  },
-  {
-   "id": "dk-thunderstrike-event-marketing-manager-2026-12",
-   "title": "Event & Marketing Manager",
-   "company": "Thunderstrike",
-   "place": "Odense",
-   "country": "Danemark",
-   "cc": "DK",
-   "family": "Marketing",
-   "chances": 45,
-   "why": "Marketing, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
-   "url": "https://www.jobindex.dk/vis-job/h1721560",
-   "source": "Jobindex",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "lang": "en",
-   "auto": true,
-   "deadline": "2026-12-30"
-  },
-  {
-   "id": "dk-autohuset-vestergaard-a-brand-manager-sges-til-ford-hos-autohuset-ve-2026-12",
-   "title": "Brand Manager søges til Ford hos Autohuset Vestergaard på Amager",
-   "company": "Autohuset Vestergaard A/S - Amager",
-   "place": "2770 Kastrup",
-   "country": "Danemark",
-   "cc": "DK",
-   "family": "Marque & produit",
-   "chances": 44,
-   "why": "Marque et produit. Estimation automatique, permis de travail à prévoir.",
-   "url": "https://www.jobindex.dk/vis-job/r14133842",
-   "source": "Jobindex",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "lang": "",
-   "auto": true,
-   "deadline": "2027-01-02"
   }
  ]
 }
