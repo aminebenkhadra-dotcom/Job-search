@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:17:41Z",
+ "updated": "2026-12-16T23:14:13Z",
  "offers": [
   {
    "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
@@ -69,6 +69,20 @@
    "source": "Talent.com",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08",
+   "auto": true,
+   "country": "Maroc"
+  },
+  {
+   "id": "pernod-ricard-trade-marketing-coordinator-pernod-ricard-ma-casablanca-2026-12",
+   "title": "Trade Marketing Coordinator | Pernod Ricard Maroc",
+   "company": "Pernod Ricard",
+   "place": "Casablanca",
+   "chances": 75,
+   "why": "Trade marketing, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=650595275024962577",
+   "source": "Talent.com",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-16",
    "auto": true,
    "country": "Maroc"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:17:41Z",
+ "updated": "2026-12-16T23:14:13Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -93,6 +93,20 @@
    "source": "Talent.com",
    "posted": "2026-12-08",
    "first_seen": "2026-12-08",
+   "auto": true
+  },
+  {
+   "id": "pernod-ricard-trade-marketing-coordinator-pernod-ricard-ma-casablanca-2026-12",
+   "title": "Trade Marketing Coordinator | Pernod Ricard Maroc",
+   "company": "Pernod Ricard",
+   "place": "Casablanca",
+   "family": "Trade marketing",
+   "chances": 75,
+   "why": "Trade marketing, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=650595275024962577",
+   "source": "Talent.com",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-16",
    "auto": true
   },
   {
@@ -1680,20 +1694,6 @@
    "url": "https://ma.talent.com/view?id=641375569959977492",
    "source": "Talent.com",
    "posted": "2026-10-14",
-   "first_seen": "2026-10-30",
-   "auto": true
-  },
-  {
-   "id": "interface-rh-key-account-director-casablanca-2026-10",
-   "title": "Key Account Director",
-   "company": "Interface RH",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 29,
-   "why": "Direction, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=643726666637574301",
-   "source": "Talent.com",
-   "posted": "2026-10-30",
    "first_seen": "2026-10-30",
    "auto": true
   }
