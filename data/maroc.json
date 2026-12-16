@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:30:13Z",
+ "updated": "2026-12-16T16:17:41Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -692,6 +692,20 @@
    "auto": true
   },
   {
+   "id": "glovo-account-manager-safi-2026-12",
+   "title": "Account Manager",
+   "company": "Glovo",
+   "place": "Safi",
+   "family": "Vente & comptes clés",
+   "chances": 46,
+   "why": "Vente et comptes clés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=617072965015967346",
+   "source": "Talent.com",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "auto": true
+  },
+  {
    "id": "michael-page-cabinet-de-marketing-manager-h-f-b2b-casablanca-2026-08",
    "title": "Marketing Manager H/F - B2B",
    "company": "Michael Page · cabinet de recrutement",
@@ -1087,6 +1101,20 @@
    "auto": true
   },
   {
+   "id": "talents-partners-responsable-commercial-casablanca-2026-12",
+   "title": "Responsable commercial",
+   "company": "Talents Partners",
+   "place": "Casablanca",
+   "family": "Vente & comptes clés",
+   "chances": 36,
+   "why": "Vente et comptes clés. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=650359042629438697",
+   "source": "Talent.com",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "auto": true
+  },
+  {
    "id": "alya-pay-growth-marketing-manager-casablanca-2026-09",
    "title": "Growth Marketing Manager",
    "company": "ALYA PAY",
@@ -1183,6 +1211,20 @@
    "first_seen": "2026-11-28",
    "auto": true,
    "deadline": "2027-01-28"
+  },
+  {
+   "id": "talents-partners-responsable-marketing-et-communication-casablanca-2026-12",
+   "title": "Responsable Marketing et communication",
+   "company": "Talents Partners",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 35,
+   "why": "Marketing, secteur éloigné de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=650381524039371266",
+   "source": "Talent.com",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "auto": true
   },
   {
    "id": "lenovo-client-account-manager-morocco-casablanca-2026-10",
@@ -1653,48 +1695,6 @@
    "source": "Talent.com",
    "posted": "2026-10-30",
    "first_seen": "2026-10-30",
-   "auto": true
-  },
-  {
-   "id": "accor-directeur-commercial-f-h-agadir-2026-11",
-   "title": "Directeur Commercial (F/H)",
-   "company": "Accor",
-   "place": "Agadir",
-   "family": "Direction",
-   "chances": 29,
-   "why": "Direction, 3 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=644734620699328669",
-   "source": "Talent.com",
-   "posted": "2026-11-06",
-   "first_seen": "2026-11-06",
-   "auto": true
-  },
-  {
-   "id": "arrow-ecs-support-center-analytics-product-manager-casablanca-2026-11",
-   "title": "Analytics Product Manager",
-   "company": "Arrow ECS Support Center Morocco, S.A.R.L.A.U",
-   "place": "Casablanca",
-   "family": "Marque & produit",
-   "chances": 29,
-   "why": "Marque et produit, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=609308537132359285",
-   "source": "Talent.com",
-   "posted": "2026-11-11",
-   "first_seen": "2026-11-14",
-   "auto": true
-  },
-  {
-   "id": "societe-generale-marketing-coordinator-casablanca-2026-11",
-   "title": "Marketing Coordinator",
-   "company": "Société Générale",
-   "place": "Casablanca",
-   "family": "Marketing",
-   "chances": 29,
-   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=645596401754965245",
-   "source": "Talent.com",
-   "posted": "2026-11-11",
-   "first_seen": "2026-11-11",
    "auto": true
   }
  ]
