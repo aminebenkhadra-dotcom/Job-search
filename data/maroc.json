@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:14:13Z",
+ "updated": "2026-12-17T11:53:51Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -900,21 +900,6 @@
    "auto": true
   },
   {
-   "id": "xcdm-maroc-directeur-commercial-et-marketing-immobilier-casablanca-2026-10",
-   "title": "Directeur Commercial et Marketing Immobilier",
-   "company": "XCDM Maroc",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 39,
-   "why": "Direction, 10 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-directeur-commercial-et-marketing-immobilier-recrutement-xcdm-maroc-casablanca-187619.html",
-   "source": "ReKrute",
-   "posted": "2026-10-16",
-   "first_seen": "2026-10-30",
-   "auto": true,
-   "deadline": "2026-12-16"
-  },
-  {
    "id": "digital-virgo-product-manager-gaming-vas-products-africa-casablanca-2026-11",
    "title": "Product Manager – Gaming VAS Products Africa",
    "company": "Digital Virgo",
@@ -1013,6 +998,20 @@
    "first_seen": "2026-11-26",
    "auto": true,
    "deadline": "2027-01-26"
+  },
+  {
+   "id": "innoflex-representant-commercial-casablanca-2026-12",
+   "title": "Représentant Commercial",
+   "company": "Innoflex",
+   "place": "Casablanca",
+   "family": "Vente & comptes clés",
+   "chances": 38,
+   "why": "Vente et comptes clés, 3 ans minimum demandés. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/innoflex/jobs/representant-commercial-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "auto": true
   },
   {
    "id": "michael-page-cabinet-de-chef-de-projet-senior-communication-institut-casablanca-2026-10",
