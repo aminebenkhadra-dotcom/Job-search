@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:35:37Z",
+ "updated": "2026-12-18T16:55:34Z",
  "offers": [
   {
    "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
@@ -175,6 +175,21 @@
    "country": "Maroc"
   },
   {
+   "id": "confidentiel-marketing-manager-casablanca-2026-12",
+   "title": "Marketing Manager",
+   "company": "Confidentiel",
+   "place": "Casablanca",
+   "chances": 65,
+   "why": "Marketing, 5 à 10 ans demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-marketing-manager-recrutement-confidentiel-casablanca-189767.html",
+   "source": "ReKrute",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "auto": true,
+   "deadline": "2027-02-18",
+   "country": "Maroc"
+  },
+  {
    "id": "groupe-label-vie-carrefo-responsable-marketing-operationnel-casablanca-2026-11",
    "title": "Responsable Marketing Opérationnel",
    "company": "Groupe Label'Vie - Carrefour",
@@ -187,6 +202,21 @@
    "first_seen": "2026-11-09",
    "auto": true,
    "deadline": "2027-01-09",
+   "country": "Maroc"
+  },
+  {
+   "id": "confidentiel-brand-manager-h-f-casablanca-2026-12",
+   "title": "Brand Manager (H/F)",
+   "company": "Confidentiel",
+   "place": "Casablanca",
+   "chances": 63,
+   "why": "Marque et produit, 5 à 10 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-brand-manager-hf-recrutement-confidentiel-casablanca-189762.html",
+   "source": "ReKrute",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "auto": true,
+   "deadline": "2027-02-18",
    "country": "Maroc"
   },
   {
@@ -396,35 +426,6 @@
    "posted": "2026-10-08",
    "first_seen": "2026-10-12",
    "deadline": "2027-01-08",
-   "country": "Maroc"
-  },
-  {
-   "id": "tech-first-gulf-marketing-executive-morocco-casablanca-2026-11",
-   "title": "Marketing Executive (Morocco)",
-   "company": "Tech First Gulf",
-   "place": "Casablanca",
-   "chances": 55,
-   "why": "Marketing, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=644634309101944989",
-   "source": "Talent.com",
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-05",
-   "auto": true,
-   "country": "Maroc"
-  },
-  {
-   "id": "foods-and-goods-brand-manager-h-f-sales-marketing-bouskoura-2026-11",
-   "title": "Brand Manager (H/F) - Sales & Marketing",
-   "company": "Foods and Goods",
-   "place": "Bouskoura",
-   "chances": 55,
-   "why": "Marque et produit, 1 à 5 ans demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-brand-manager-hf---sales-marketing-recrutement-foods-and-goods-bouskoura-188655.html",
-   "source": "ReKrute",
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-19",
-   "auto": true,
-   "deadline": "2027-01-19",
    "country": "Maroc"
   },
   {
