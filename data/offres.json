@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:44:47Z",
+ "updated": "2026-12-18T11:35:37Z",
  "offers": [
   {
    "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
@@ -190,24 +190,6 @@
    "country": "Maroc"
   },
   {
-   "id": "se-table-love-ab-e-commerce-stockroom-manager-2026-12",
-   "title": "E-commerce & Stockroom Manager",
-   "company": "Table love AB",
-   "place": "STOCKHOLM",
-   "country": "Suède",
-   "cc": "SE",
-   "family": "Marketing",
-   "chances": 63,
-   "why": "Marketing, annonce en anglais, votre atout : français, arabe, Afrique ou MENA. Estimation automatique, permis de travail à prévoir.",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31825884",
-   "source": "Platsbanken",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-16",
-   "lang": "en",
-   "auto": true,
-   "deadline": "2026-12-17"
-  },
-  {
    "id": "dk-arla-foods-amba-brand-manager-mypc-copenhagen-2026-11",
    "title": "Brand Manager MYPC - Copenhagen",
    "company": "Arla Foods amba",
@@ -268,6 +250,20 @@
    "source": "Jobzyn",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13",
+   "auto": true,
+   "country": "Maroc"
+  },
+  {
+   "id": "sevenpm-directeur-trice-marque-et-communication-casablanca-2026-12",
+   "title": "Directeur(trice) Marque et Communication",
+   "company": "SevenPM",
+   "place": "Casablanca",
+   "chances": 60,
+   "why": "Marque et produit, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/sevenpm/jobs/directeurtrice-marque-et-communication-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18",
    "auto": true,
    "country": "Maroc"
   },
