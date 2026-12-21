@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:29:07Z",
+ "updated": "2026-12-21T23:14:23Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -135,6 +135,20 @@
    "posted": "2026-10-29",
    "source": "Jobzyn",
    "first_seen": "2026-10-30"
+  },
+  {
+   "id": "talents-partners-responsable-marketing-fmcg-casablanca-2026-12",
+   "title": "Responsable marketing « FMCG »",
+   "company": "Talents Partners",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 70,
+   "why": "Marketing, 8 ans minimum demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=650359049581563113",
+   "source": "Talent.com",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-21",
+   "auto": true
   },
   {
    "id": "innoflex-responsable-commercial-hospitality-gms-et-gr-had-soualem-2026-10",
@@ -1686,19 +1700,6 @@
    "url": "https://to.indeed.com/aamlgknqbk27",
    "source": "Indeed",
    "posted": "2026-10-06",
-   "first_seen": "2026-10-12"
-  },
-  {
-   "id": "sigman-manager-developpement-commercial-afrique-moyen-orient-casablanca-2026-10",
-   "title": "Manager Développement Commercial Afrique & Moyen-Orient",
-   "company": "Sigman",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 30,
-   "why": "Développement à l'export en Afrique, que vous avez pratiqué. Secteur non précisé. Estimation d'après l'intitulé seul.",
-   "url": "https://to.indeed.com/aadbfdkp78w7",
-   "source": "Indeed",
-   "posted": "2026-10-08",
    "first_seen": "2026-10-12"
   }
  ]
