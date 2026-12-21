@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:16:20Z",
+ "updated": "2026-12-21T13:29:07Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -705,6 +705,21 @@
    "first_seen": "2026-12-12",
    "auto": true,
    "deadline": "2027-02-12"
+  },
+  {
+   "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",
+   "title": "Directeur Marketing – International & New Businesses (H/F)",
+   "company": "Sothema",
+   "place": "Bouskoura",
+   "family": "Marketing",
+   "chances": 48,
+   "why": "Marketing, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-directeur-marketing-international-new-businesses-hf-recrutement-sothema-bouskoura-189835.html",
+   "source": "ReKrute",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "auto": true,
+   "deadline": "2027-02-21"
   },
   {
    "id": "haut-commissariat-au-pla-expert-senior-en-communication-institutionne-rabat-2026-11",
@@ -1685,20 +1700,6 @@
    "source": "Indeed",
    "posted": "2026-10-08",
    "first_seen": "2026-10-12"
-  },
-  {
-   "id": "trend-micro-strategic-account-manager-maroc-2026-10",
-   "title": "Strategic Account Manager",
-   "company": "Trend Micro",
-   "place": "Maroc",
-   "family": "Vente & comptes clés",
-   "chances": 30,
-   "why": "Vente et comptes clés. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=621077833947553527",
-   "source": "Talent.com",
-   "posted": "2026-10-27",
-   "first_seen": "2026-11-25",
-   "auto": true
   }
  ]
 }
