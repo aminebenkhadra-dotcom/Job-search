@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:56:40Z",
+ "updated": "2026-12-22T21:39:42Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -233,6 +233,20 @@
    "first_seen": "2026-12-18",
    "auto": true,
    "deadline": "2027-02-18"
+  },
+  {
+   "id": "glovo-sr-trade-marketing-analyst-casablanca-2026-12",
+   "title": "Sr Trade Marketing Analyst",
+   "company": "Glovo",
+   "place": "Casablanca",
+   "family": "Trade marketing",
+   "chances": 65,
+   "why": "Trade marketing, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=651020071760300546",
+   "source": "Talent.com",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "auto": true
   },
   {
    "id": "groupe-label-vie-carrefo-responsable-marketing-operationnel-casablanca-2026-11",
@@ -704,21 +718,6 @@
    "posted": "2026-12-10",
    "first_seen": "2026-12-10",
    "auto": true
-  },
-  {
-   "id": "groupe-label-vie-carrefo-category-manager-casablanca-2026-12",
-   "title": "Category Manager",
-   "company": "Groupe Label'Vie - Carrefour",
-   "place": "Casablanca",
-   "family": "Category",
-   "chances": 48,
-   "why": "Category management, 3 à 5 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-category-manager-recrutement-groupe-labelvie---carrefour-casablanca-189573.html",
-   "source": "ReKrute",
-   "posted": "2026-12-12",
-   "first_seen": "2026-12-12",
-   "auto": true,
-   "deadline": "2027-02-12"
   },
   {
    "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",
