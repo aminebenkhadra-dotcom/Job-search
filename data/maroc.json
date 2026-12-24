@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:31:28Z",
+ "updated": "2026-12-24T12:46:04Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -720,6 +720,21 @@
    "auto": true
   },
   {
+   "id": "groupe-label-vie-carrefo-category-manager-casablanca-2026-12",
+   "title": "Category Manager",
+   "company": "Groupe Label'Vie - Carrefour",
+   "place": "Casablanca",
+   "family": "Category",
+   "chances": 48,
+   "why": "Category management, 3 à 5 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-category-manager-recrutement-groupe-labelvie---carrefour-casablanca-189573.html",
+   "source": "ReKrute",
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-24",
+   "auto": true,
+   "deadline": "2027-02-12"
+  },
+  {
    "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",
    "title": "Directeur Marketing – International & New Businesses (H/F)",
    "company": "Sothema",
@@ -817,20 +832,6 @@
    "source": "Jobzyn",
    "posted": "",
    "first_seen": "2026-10-30"
-  },
-  {
-   "id": "confidentiel-chef-de-projet-digital-casablanca-2026-09",
-   "title": "Chef De Projet Digital",
-   "company": "Confidentiel",
-   "place": "Casablanca",
-   "family": "Marketing",
-   "chances": 45,
-   "why": "Marketing, 5 ans minimum demandés, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.marocadres.com/Offre?id=2539",
-   "source": "MaroCadres",
-   "posted": "2026-09-24",
-   "first_seen": "2026-10-30",
-   "auto": true
   },
   {
    "id": "interface-directeur-commercial-fmcg-agadir-2026-10",
