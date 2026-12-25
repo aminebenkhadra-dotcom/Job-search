@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:28:21Z",
+ "updated": "2026-12-25T12:34:31Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -718,6 +718,21 @@
    "posted": "2026-12-10",
    "first_seen": "2026-12-10",
    "auto": true
+  },
+  {
+   "id": "groupe-label-vie-carrefo-category-manager-casablanca-2026-12",
+   "title": "Category Manager",
+   "company": "Groupe Label'Vie - Carrefour",
+   "place": "Casablanca",
+   "family": "Category",
+   "chances": 48,
+   "why": "Category management, 3 à 5 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-category-manager-recrutement-groupe-labelvie---carrefour-casablanca-189573.html",
+   "source": "ReKrute",
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-25",
+   "auto": true,
+   "deadline": "2027-02-12"
   },
   {
    "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",
@@ -1622,6 +1637,20 @@
    "deadline": "2027-02-07"
   },
   {
+   "id": "talents-partners-responsable-marketing-digital-casablanca-2026-12",
+   "title": "RESPONSABLE MARKETING DIGITAL",
+   "company": "Talents Partners",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 31,
+   "why": "Marketing, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=534436532651624422",
+   "source": "Talent.com",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-25",
+   "auto": true
+  },
+  {
    "id": "capgemini-engineering-sales-marketing-et-revenue-manager-casablanca-2026-12",
    "title": "Sales, Marketing et Revenue Manager",
    "company": "Capgemini Engineering",
@@ -1676,32 +1705,6 @@
    "posted": "",
    "first_seen": "2026-11-14",
    "auto": true
-  },
-  {
-   "id": "beyondcom-directeur-marketing-casablanca-2026-09",
-   "title": "Directeur/trice Marketing",
-   "company": "Beyondcom",
-   "place": "Casablanca",
-   "family": "Marketing",
-   "chances": 30,
-   "why": "Direction marketing, à votre niveau. Frein : probablement côté agence. Estimation d'après l'intitulé seul.",
-   "url": "https://to.indeed.com/aalkh6r2hscn",
-   "source": "Indeed",
-   "posted": "2026-09-28",
-   "first_seen": "2026-10-12"
-  },
-  {
-   "id": "distribution-key-account-manager-casablanca-2026-10",
-   "title": "Key Account Manager",
-   "company": "Société de distribution · grande consommation",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 30,
-   "why": "Grands comptes en grande distribution. Frein : 3 à 5 ans demandés, vous êtes surqualifié.",
-   "url": "https://to.indeed.com/aab9ctqqfstb",
-   "source": "Indeed",
-   "posted": "2026-10-06",
-   "first_seen": "2026-10-12"
   }
  ]
 }
