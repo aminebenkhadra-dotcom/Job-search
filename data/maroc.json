@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:34:31Z",
+ "updated": "2026-12-25T21:33:43Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -718,21 +718,6 @@
    "posted": "2026-12-10",
    "first_seen": "2026-12-10",
    "auto": true
-  },
-  {
-   "id": "groupe-label-vie-carrefo-category-manager-casablanca-2026-12",
-   "title": "Category Manager",
-   "company": "Groupe Label'Vie - Carrefour",
-   "place": "Casablanca",
-   "family": "Category",
-   "chances": 48,
-   "why": "Category management, 3 à 5 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-category-manager-recrutement-groupe-labelvie---carrefour-casablanca-189573.html",
-   "source": "ReKrute",
-   "posted": "2026-12-12",
-   "first_seen": "2026-12-25",
-   "auto": true,
-   "deadline": "2027-02-12"
   },
   {
    "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",
@@ -1705,6 +1690,21 @@
    "posted": "",
    "first_seen": "2026-11-14",
    "auto": true
+  },
+  {
+   "id": "confidentiel-chef-de-produit-casablanca-2026-12",
+   "title": "Chef de Produit",
+   "company": "Confidentiel",
+   "place": "Casablanca",
+   "family": "Marque & produit",
+   "chances": 30,
+   "why": "Marque et produit, 1 à 3 ans demandés, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-chef-de-produit-recrutement-confidentiel-casablanca-188686.html",
+   "source": "ReKrute",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-25",
+   "auto": true,
+   "deadline": "2027-01-20"
   }
  ]
 }
