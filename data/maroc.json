@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:02:44Z",
+ "updated": "2026-12-27T20:58:18Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -246,6 +246,20 @@
    "source": "Talent.com",
    "posted": "2026-12-22",
    "first_seen": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "michael-page-cabinet-de-responsable-grands-comptes-marketing-h-f-agadir-2026-10",
+   "title": "Responsable Grands Comptes & Marketing H/F",
+   "company": "Michael Page · cabinet de recrutement",
+   "place": "Agadir",
+   "family": "Marketing",
+   "chances": 64,
+   "why": "Marketing, 8 ans minimum demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.michaelpageafrica.com/fr/job-detail/responsable-grands-comptes-marketing-hf-agadir/ref/jn-102026-7132652",
+   "source": "Michael Page",
+   "posted": "",
+   "first_seen": "2026-12-27",
    "auto": true
   },
   {
@@ -705,21 +719,6 @@
    "posted": "2026-12-10",
    "first_seen": "2026-12-10",
    "auto": true
-  },
-  {
-   "id": "groupe-label-vie-carrefo-category-manager-casablanca-2026-12",
-   "title": "Category Manager",
-   "company": "Groupe Label'Vie - Carrefour",
-   "place": "Casablanca",
-   "family": "Category",
-   "chances": 48,
-   "why": "Category management, 3 à 5 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-category-manager-recrutement-groupe-labelvie---carrefour-casablanca-189573.html",
-   "source": "ReKrute",
-   "posted": "2026-12-12",
-   "first_seen": "2026-12-27",
-   "auto": true,
-   "deadline": "2027-02-12"
   },
   {
    "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",

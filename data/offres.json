@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:02:44Z",
+ "updated": "2026-12-27T20:58:18Z",
  "offers": [
   {
    "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
@@ -200,6 +200,20 @@
    "country": "Maroc"
   },
   {
+   "id": "michael-page-cabinet-de-responsable-grands-comptes-marketing-h-f-agadir-2026-10",
+   "title": "Responsable Grands Comptes & Marketing H/F",
+   "company": "Michael Page · cabinet de recrutement",
+   "place": "Agadir",
+   "chances": 64,
+   "why": "Marketing, 8 ans minimum demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.michaelpageafrica.com/fr/job-detail/responsable-grands-comptes-marketing-hf-agadir/ref/jn-102026-7132652",
+   "source": "Michael Page",
+   "posted": "",
+   "first_seen": "2026-12-27",
+   "auto": true,
+   "country": "Maroc"
+  },
+  {
    "id": "groupe-label-vie-carrefo-responsable-marketing-operationnel-casablanca-2026-11",
    "title": "Responsable Marketing Opérationnel",
    "company": "Groupe Label'Vie - Carrefour",
@@ -358,21 +372,6 @@
    "first_seen": "2026-11-25",
    "auto": true,
    "deadline": "2027-01-25",
-   "country": "Maroc"
-  },
-  {
-   "id": "kitea-group-ecommerce-manager-casablanca-2026-12",
-   "title": "Ecommerce Manager",
-   "company": "KITEA Group",
-   "place": "Casablanca",
-   "chances": 56,
-   "why": "Marketing, 9 à 10 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-ecommerce-manager-recrutement-kitea-group-casablanca-189409.html",
-   "source": "ReKrute",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "auto": true,
-   "deadline": "2027-02-08",
    "country": "Maroc"
   },
   {
