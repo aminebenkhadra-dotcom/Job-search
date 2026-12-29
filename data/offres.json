@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:48:04Z",
+ "updated": "2026-12-29T00:51:16Z",
  "offers": [
   {
    "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
@@ -128,6 +128,24 @@
    "country": "Maroc"
   },
   {
+   "id": "dk-hth-marketing-director-hth-2026-12",
+   "title": "Marketing Director, HTH",
+   "company": "HTH",
+   "place": "Tilst",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Marketing",
+   "chances": 66,
+   "why": "Marketing, annonce en anglais, grande consommation, votre secteur. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1728966",
+   "source": "Jobindex",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-29",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-20"
+  },
+  {
    "id": "flormar-brand-manager-casablanca-2026-11",
    "title": "Brand Manager",
    "company": "Flormar",
@@ -229,6 +247,24 @@
    "country": "Maroc"
   },
   {
+   "id": "se-new-terms-ab-category-manager-external-brands-2026-12",
+   "title": "Category Manager – External Brands",
+   "company": "New Terms AB",
+   "place": "Stockholm",
+   "country": "Suède",
+   "cc": "SE",
+   "family": "Category",
+   "chances": 63,
+   "why": "Category management, annonce en anglais, grande consommation, votre secteur. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31861767",
+   "source": "Platsbanken",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-29",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-15"
+  },
+  {
    "id": "confidentiel-brand-manager-h-f-casablanca-2026-12",
    "title": "Brand Manager (H/F)",
    "company": "Confidentiel",
@@ -260,6 +296,24 @@
    "lang": "en",
    "auto": true,
    "deadline": "2027-01-01"
+  },
+  {
+   "id": "se-swedish-nutra-ab-b2b-digital-marketing-manager-2026-12",
+   "title": "B2B Digital Marketing Manager",
+   "company": "Swedish Nutra AB",
+   "place": "Malmö",
+   "country": "Suède",
+   "cc": "SE",
+   "family": "Marketing",
+   "chances": 61,
+   "why": "Marketing, annonce en anglais, grande consommation, votre secteur. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31870113",
+   "source": "Platsbanken",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-29",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-17"
   },
   {
    "id": "jobzyn-confidential-directeur-trice-marque-et-communication-casablanca-2026-11",
@@ -429,6 +483,24 @@
    "deadline": "2027-01-04"
   },
   {
+   "id": "dk-folkekirkens-ndhjlp-head-of-digital-transformation-2026-12",
+   "title": "Head of Digital Transformation",
+   "company": "Folkekirkens Nødhjælp",
+   "place": "Copenhagen",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Marketing",
+   "chances": 52,
+   "why": "Marketing, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1727559",
+   "source": "Jobindex",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-29",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-11"
+  },
+  {
    "id": "dk-hth-product-manager-for-invita-2026-12",
    "title": "Product Manager for INVITA",
    "company": "HTH",
@@ -445,6 +517,24 @@
    "lang": "en",
    "auto": true,
    "deadline": "2026-12-29"
+  },
+  {
+   "id": "dk-mcdonalds-aalborg-category-menu-insights-manager-2026-12",
+   "title": "Category & Menu Insights Manager",
+   "company": "Mcdonald´s Aalborg",
+   "place": "København",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Category",
+   "chances": 51,
+   "why": "Category management, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/r14160338",
+   "source": "Jobindex",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-29",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-02-14"
   },
   {
    "id": "dk-jomp-dk-hospitality-jobs-buhlmann-hotels-sger-leisure-travel-trade-sa-2026-12",
@@ -517,6 +607,24 @@
    "lang": "",
    "auto": true,
    "deadline": "2027-02-11"
+  },
+  {
+   "id": "dk-gml-a-s-actona-group-product-manager-furniture-2026-12",
+   "title": "Actona Group – Product Manager, Furniture",
+   "company": "GML A/S",
+   "place": "Holstebro",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Marque & produit",
+   "chances": 49,
+   "why": "Marque et produit, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1728930",
+   "source": "Jobindex",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-29",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-20"
   },
   {
    "id": "dk-simcorp-a-s-head-of-global-commercial-2026-11",
@@ -610,24 +718,6 @@
    "deadline": "2026-12-29"
   },
   {
-   "id": "dk-saab-danmark-a-s-marketing-communication-manager-2026-12",
-   "title": "Marketing & Communication Manager",
-   "company": "Saab Danmark A/S",
-   "place": "Sønderborg",
-   "country": "Danemark",
-   "cc": "DK",
-   "family": "Marketing",
-   "chances": 47,
-   "why": "Marketing, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
-   "url": "https://www.jobindex.dk/vis-job/h1712644",
-   "source": "Jobindex",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-03",
-   "lang": "en",
-   "auto": true,
-   "deadline": "2026-12-28"
-  },
-  {
    "id": "no-leon-bianca-as-independent-sales-person-2026-12",
    "title": "Independent Sales Person",
    "company": "León Bianca As",
@@ -644,6 +734,60 @@
    "lang": "en",
    "auto": true,
    "deadline": "2027-01-03"
+  },
+  {
+   "id": "dk-grundfos-a-s-digital-marketing-manager-2026-12",
+   "title": "Digital Marketing Manager",
+   "company": "Grundfos A/S",
+   "place": "Bjerringbro and hybrid",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Marketing",
+   "chances": 47,
+   "why": "Marketing, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1717655",
+   "source": "Jobindex",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-29",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-12"
+  },
+  {
+   "id": "dk-unilever-danmark-a-s-denmark-foods-key-account-manager-2026-12",
+   "title": "Denmark Foods Key Account Manager",
+   "company": "Unilever Danmark A/S",
+   "place": "Copenhagen",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Vente & comptes clés",
+   "chances": 47,
+   "why": "Vente et comptes clés, annonce en anglais, grande consommation, votre secteur. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1726838",
+   "source": "Jobindex",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-29",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2026-12-31"
+  },
+  {
+   "id": "dk-the-network-product-manager-2026-12",
+   "title": "Product Manager",
+   "company": "The Network",
+   "place": "Vejle",
+   "country": "Danemark",
+   "cc": "DK",
+   "family": "Marque & produit",
+   "chances": 47,
+   "why": "Marque et produit, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
+   "url": "https://www.jobindex.dk/vis-job/h1728864",
+   "source": "Jobindex",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-29",
+   "lang": "en",
+   "auto": true,
+   "deadline": "2027-01-20"
   },
   {
    "id": "se-incluso-ab-hands-on-marketing-project-manager-2026-11",
