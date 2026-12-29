@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:46:50Z",
+ "updated": "2026-12-29T13:55:35Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -10,6 +10,20 @@
   "Fed Africa"
  ],
  "offers": [
+  {
+   "id": "kitea-head-of-marketing-customer-intelligence-casablanca-2026-10",
+   "title": "Head Of Marketing & Customer Intelligence",
+   "company": "KITEA",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 80,
+   "why": "Marketing, 10 ans minimum demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/head-of-marketing-customer-intelligence-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-29",
+   "auto": true
+  },
   {
    "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
    "title": "Senior Trade Marketing Manager",
@@ -349,6 +363,20 @@
    "auto": true
   },
   {
+   "id": "kitea-category-manager-casablanca-2026-10",
+   "title": "Category Manager",
+   "company": "KITEA",
+   "place": "Casablanca",
+   "family": "Category",
+   "chances": 58,
+   "why": "Category management, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/category-manager-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-29",
+   "auto": true
+  },
+  {
    "id": "michael-page-cabinet-de-category-manager-buyer-h-f-casablanca-2025-12",
    "title": "Category Manager / Buyer (H/F)",
    "company": "Michael Page · cabinet de recrutement",
@@ -419,6 +447,20 @@
    "posted": "2026-10-08",
    "first_seen": "2026-10-12",
    "deadline": "2027-01-08"
+  },
+  {
+   "id": "innoflex-responsable-marketing-et-digital-casablanca-2026-10",
+   "title": "Responsable Marketing et Digital",
+   "company": "Innoflex",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 55,
+   "why": "Marketing, 3 ans minimum demandés, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/innoflex/jobs/responsable-marketing-et-digital-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-29",
+   "auto": true
   },
   {
    "id": "tech-first-gulf-marketing-executive-morocco-casablanca-2026-11",
@@ -537,6 +579,20 @@
    "auto": true
   },
   {
+   "id": "innoflex-e-commerce-brand-manager-enia-had-soualem-2026-10",
+   "title": "E-commerce & Brand Manager – Enia",
+   "company": "Innoflex",
+   "place": "Had Soualem",
+   "family": "Marque & produit",
+   "chances": 51,
+   "why": "Marque et produit, 5 à 9 ans demandés. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/innoflex/jobs/e-commerce-brand-manager-enia-had-soualem",
+   "source": "Jobzyn",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-29",
+   "auto": true
+  },
+  {
    "id": "marocannonces-com-chef-de-projet-marketing-ain-chock-casablanca-2026-11",
    "title": "CHEF DE PROJET MARKETING (Aïn Chock)",
    "company": "MarocAnnonces.com",
@@ -564,6 +620,20 @@
    "first_seen": "2026-11-17",
    "auto": true,
    "deadline": "2027-01-17"
+  },
+  {
+   "id": "groupe-assiette-nordique-responsable-developpement-commercial-casablanca-2026-12",
+   "title": "Responsable Développement Commercial",
+   "company": "Groupe Assiette Nordique",
+   "place": "Casablanca",
+   "family": "Vente & comptes clés",
+   "chances": 50,
+   "why": "Vente et comptes clés, 10 ans minimum demandés, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/groupe-assiette-nordique/jobs/responsable-developpement-commercial-casablanca-1",
+   "source": "Jobzyn",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-29",
+   "auto": true
   },
   {
    "id": "accor-responsable-marketing-agadir-2026-10",
@@ -649,6 +719,21 @@
    "posted": "2026-12-10",
    "first_seen": "2026-12-10",
    "auto": true
+  },
+  {
+   "id": "groupe-label-vie-carrefo-category-manager-casablanca-2026-12",
+   "title": "Category Manager",
+   "company": "Groupe Label'Vie - Carrefour",
+   "place": "Casablanca",
+   "family": "Category",
+   "chances": 48,
+   "why": "Category management, 3 à 5 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-category-manager-recrutement-groupe-labelvie---carrefour-casablanca-189573.html",
+   "source": "ReKrute",
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-29",
+   "auto": true,
+   "deadline": "2027-02-12"
   },
   {
    "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",
@@ -1426,6 +1511,20 @@
    "auto": true
   },
   {
+   "id": "inwi-manager-marketing-casablanca-2026-10",
+   "title": "Manager Marketing",
+   "company": "inwi",
+   "place": "Casablanca",
+   "family": "Marketing",
+   "chances": 32,
+   "why": "Marketing, 8 à 9 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/inwi/jobs/manager-marketing-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-29",
+   "auto": true
+  },
+  {
    "id": "cypher-marketing-communications-specialist-casablanca-2026-11",
    "title": "Marketing & Communications Specialist",
    "company": "Cypher",
@@ -1609,108 +1708,6 @@
    "first_seen": "2026-12-29",
    "auto": true,
    "deadline": "2027-02-07"
-  },
-  {
-   "id": "centrale-automobile-cher-responsable-des-ventes-reseau-casablanca-2026-10",
-   "title": "Responsable des Ventes Réseau",
-   "company": "Centrale Automobile Chérifienne (CAC)",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 24,
-   "why": "Vente et comptes clés, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/centrale-automobile-chérifienne-cac/jobs/responsable-des-ventes-reseau-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-10-29",
-   "first_seen": "2026-12-29",
-   "auto": true
-  },
-  {
-   "id": "groupe-le-matin-chef-de-projet-communication-editoriale-casablanca-2026-12",
-   "title": "Chef De Projet Communication Éditoriale",
-   "company": "Groupe Le Matin",
-   "place": "Casablanca",
-   "family": "Marketing",
-   "chances": 24,
-   "why": "Marketing, 3 à 5 ans demandés. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-chef-de-projet-communication-editoriale-recrutement-groupe-le-matin-casablanca-189159.html",
-   "source": "ReKrute",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-29",
-   "auto": true,
-   "deadline": "2027-02-01"
-  },
-  {
-   "id": "michael-page-cabinet-de-technical-sales-manager-h-f-industrie-b2b-casablanca-2026-11",
-   "title": "Technical Sales Manager H/F (Industrie B2B)",
-   "company": "Michael Page · cabinet de recrutement",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 22,
-   "why": "Vente et comptes clés, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/technical-sales-manager-hf-industrie-b2b-casablanca/ref/jn-112026-7155096",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-12-29",
-   "auto": true
-  },
-  {
-   "id": "crit-chef-des-ventes-secteur-automobile-casablanca-2026-11",
-   "title": "Chef Des Ventes – Secteur Automobile",
-   "company": "CRIT",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 22,
-   "why": "Vente et comptes clés, 3 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-chef-des-ventes-secteur-automobile-recrutement-crit-casablanca-188527.html",
-   "source": "ReKrute",
-   "posted": "2026-11-16",
-   "first_seen": "2026-12-29",
-   "auto": true,
-   "deadline": "2027-01-16"
-  },
-  {
-   "id": "michael-page-cabinet-de-country-manager-h-f-coatings-casablanca-2026-06",
-   "title": "Country Manager H/F (coatings)",
-   "company": "Michael Page · cabinet de recrutement",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 21,
-   "why": "Direction, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/country-manager-hf-coatings-casablanca/ref/jn-062026-7045645",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-12-29",
-   "auto": true
-  },
-  {
-   "id": "bouderka-responsable-marketing-et-communication-marrakech-2026-12",
-   "title": "Responsable Marketing et Communication",
-   "company": "Bouderka",
-   "place": "Marrakech",
-   "family": "Marketing",
-   "chances": 21,
-   "why": "Marketing, 5 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-responsable-marketing-et-communication-recrutement-bouderka-marrakech-189426.html",
-   "source": "ReKrute",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-29",
-   "auto": true,
-   "deadline": "2027-02-08"
-  },
-  {
-   "id": "jameel-motors-chef-de-produit-product-manager-h-f-casablanca-2026-12",
-   "title": "Chef de Produit / Product Manager (H/F)",
-   "company": "Jameel Motors",
-   "place": "Casablanca",
-   "family": "Marque & produit",
-   "chances": 21,
-   "why": "Marque et produit, 3 à 5 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-chef-de-produit-product-manager-hf-recrutement-jameel-motors-casablanca-189385.html",
-   "source": "ReKrute",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-29",
-   "auto": true,
-   "deadline": "2027-02-08"
   }
  ]
 }

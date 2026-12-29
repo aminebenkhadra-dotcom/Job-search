@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-29T00:51:16Z",
+ "updated": "2026-12-29T13:55:35Z",
  "offers": [
+  {
+   "id": "kitea-head-of-marketing-customer-intelligence-casablanca-2026-10",
+   "title": "Head Of Marketing & Customer Intelligence",
+   "company": "KITEA",
+   "place": "Casablanca",
+   "chances": 80,
+   "why": "Marketing, 10 ans minimum demandés, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/head-of-marketing-customer-intelligence-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-29",
+   "auto": true,
+   "country": "Maroc"
+  },
   {
    "id": "flormar-senior-trade-marketing-manager-bouskoura-2026-12",
    "title": "Senior Trade Marketing Manager",
@@ -386,6 +400,20 @@
    "country": "Maroc"
   },
   {
+   "id": "kitea-category-manager-casablanca-2026-10",
+   "title": "Category Manager",
+   "company": "KITEA",
+   "place": "Casablanca",
+   "chances": 58,
+   "why": "Category management, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/category-manager-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-29",
+   "auto": true,
+   "country": "Maroc"
+  },
+  {
    "id": "michael-page-cabinet-de-category-manager-buyer-h-f-casablanca-2025-12",
    "title": "Category Manager / Buyer (H/F)",
    "company": "Michael Page · cabinet de recrutement",
@@ -397,35 +425,6 @@
    "posted": "",
    "first_seen": "2026-11-26",
    "auto": true,
-   "country": "Maroc"
-  },
-  {
-   "id": "yo-ai-labs-product-manager-remote-casablanca-2026-10",
-   "title": "Product Manager - Remote",
-   "company": "YO AI Labs",
-   "place": "Casablanca",
-   "chances": 56,
-   "why": "Marque et produit, 9 ans minimum demandés. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://ma.talent.com/view?id=640242385073539906",
-   "source": "Talent.com",
-   "posted": "2026-10-15",
-   "first_seen": "2026-10-31",
-   "auto": true,
-   "country": "Maroc"
-  },
-  {
-   "id": "maymana-responsable-commercial-rabat-2026-11",
-   "title": "Responsable commercial",
-   "company": "Maymana",
-   "place": "Rabat",
-   "chances": 56,
-   "why": "Vente et comptes clés, 10 à 20 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-responsable-commercial-recrutement-maymana-rabat-188869.html",
-   "source": "ReKrute",
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-25",
-   "auto": true,
-   "deadline": "2027-01-25",
    "country": "Maroc"
   },
   {
