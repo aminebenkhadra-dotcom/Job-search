@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:07:19Z",
+ "updated": "2026-12-30T22:26:29Z",
  "offers": [
   {
    "id": "kitea-head-of-marketing-customer-intelligence-casablanca-2026-10",
@@ -101,6 +101,20 @@
    "country": "Maroc"
   },
   {
+   "id": "michael-page-cabinet-de-directeur-commercial-h-f-distribution-fmcg-casablanca-2026-10",
+   "title": "Directeur Commercial H/F - Distribution FMCG",
+   "company": "Michael Page · cabinet de recrutement",
+   "place": "Casablanca",
+   "chances": 73,
+   "why": "Direction, 10 ans minimum demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.michaelpageafrica.com/fr/job-detail/directeur-commercial-hf-distribution-fmcg-casablanca/ref/jn-102026-7134761",
+   "source": "Michael Page",
+   "posted": "",
+   "first_seen": "2026-12-30",
+   "auto": true,
+   "country": "Maroc"
+  },
+  {
    "id": "cosmetica-brand-manager-senior-cosmetiques-h-f-casablanca-2026-10",
    "title": "Brand Manager Senior – Cosmétiques (H/F)",
    "company": "Cosmetica · marques de beauté sélectives",
@@ -144,6 +158,20 @@
    "lang": "en",
    "auto": true,
    "deadline": "2027-01-20"
+  },
+  {
+   "id": "maghreb-industries-responsable-marketing-casablanca-2026-10",
+   "title": "Responsable Marketing",
+   "company": "Maghreb Industries",
+   "place": "Casablanca",
+   "chances": 65,
+   "why": "Marketing, secteur proche de votre parcours, missions proches des vôtres. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.jobzyn.com/fr/companies/Maghreb-Industries/jobs/responsable-marketing-casablanca",
+   "source": "Jobzyn",
+   "posted": "2026-10-30",
+   "first_seen": "2026-12-30",
+   "auto": true,
+   "country": "Maroc"
   },
   {
    "id": "flormar-brand-manager-casablanca-2026-11",
@@ -298,6 +326,20 @@
    "deadline": "2027-01-01"
   },
   {
+   "id": "procter-gamble-brand-manager-casablanca-2026-12",
+   "title": "Brand Manager",
+   "company": "Procter & Gamble",
+   "place": "Casablanca",
+   "chances": 61,
+   "why": "Marque et produit, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://ma.talent.com/view?id=649538697394132667",
+   "source": "Talent.com",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-30",
+   "auto": true,
+   "country": "Maroc"
+  },
+  {
    "id": "se-swedish-nutra-ab-b2b-digital-marketing-manager-2026-12",
    "title": "B2B Digital Marketing Manager",
    "company": "Swedish Nutra AB",
@@ -383,49 +425,6 @@
    "posted": "2026-11-13",
    "first_seen": "2026-11-13",
    "auto": true,
-   "country": "Maroc"
-  },
-  {
-   "id": "kitea-category-manager-casablanca-2026-10",
-   "title": "Category Manager",
-   "company": "KITEA",
-   "place": "Casablanca",
-   "chances": 58,
-   "why": "Category management, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/kitea/jobs/category-manager-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-10-29",
-   "first_seen": "2026-12-29",
-   "auto": true,
-   "country": "Maroc"
-  },
-  {
-   "id": "michael-page-cabinet-de-category-manager-buyer-h-f-casablanca-2025-12",
-   "title": "Category Manager / Buyer (H/F)",
-   "company": "Michael Page · cabinet de recrutement",
-   "place": "Casablanca",
-   "chances": 56,
-   "why": "Category management, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/category-manager-buyer-hf-casablanca/ref/jn-122025-6909867",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-11-26",
-   "auto": true,
-   "country": "Maroc"
-  },
-  {
-   "id": "maymana-responsable-commercial-rabat-2026-11",
-   "title": "Responsable commercial",
-   "company": "Maymana",
-   "place": "Rabat",
-   "chances": 56,
-   "why": "Vente et comptes clés, 10 à 20 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-responsable-commercial-recrutement-maymana-rabat-188869.html",
-   "source": "ReKrute",
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-25",
-   "auto": true,
-   "deadline": "2027-01-25",
    "country": "Maroc"
   },
   {
