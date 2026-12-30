@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:22:45Z",
+ "updated": "2026-12-30T13:07:19Z",
  "offers": [
   {
    "id": "kitea-head-of-marketing-customer-intelligence-casablanca-2026-10",
@@ -97,20 +97,6 @@
    "source": "Talent.com",
    "posted": "2026-12-15",
    "first_seen": "2026-12-16",
-   "auto": true,
-   "country": "Maroc"
-  },
-  {
-   "id": "michael-page-cabinet-de-directeur-commercial-h-f-distribution-fmcg-casablanca-2026-10",
-   "title": "Directeur Commercial H/F - Distribution FMCG",
-   "company": "Michael Page · cabinet de recrutement",
-   "place": "Casablanca",
-   "chances": 73,
-   "why": "Direction, 10 ans minimum demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.michaelpageafrica.com/fr/job-detail/directeur-commercial-hf-distribution-fmcg-casablanca/ref/jn-102026-7134761",
-   "source": "Michael Page",
-   "posted": "",
-   "first_seen": "2026-10-30",
    "auto": true,
    "country": "Maroc"
   },
@@ -428,6 +414,21 @@
    "country": "Maroc"
   },
   {
+   "id": "maymana-responsable-commercial-rabat-2026-11",
+   "title": "Responsable commercial",
+   "company": "Maymana",
+   "place": "Rabat",
+   "chances": 56,
+   "why": "Vente et comptes clés, 10 à 20 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-responsable-commercial-recrutement-maymana-rabat-188869.html",
+   "source": "ReKrute",
+   "posted": "2026-11-25",
+   "first_seen": "2026-11-25",
+   "auto": true,
+   "deadline": "2027-01-25",
+   "country": "Maroc"
+  },
+  {
    "id": "se-h-m-hennes-mauritz-gbc-a-continent-marketing-lead-2026-12",
    "title": "Continent Marketing Lead",
    "company": "H & M Hennes & Mauritz GBC AB",
@@ -498,24 +499,6 @@
    "lang": "en",
    "auto": true,
    "deadline": "2027-01-11"
-  },
-  {
-   "id": "dk-hth-product-manager-for-invita-2026-12",
-   "title": "Product Manager for INVITA",
-   "company": "HTH",
-   "place": "Tilst og mulighed for hjemmearbejde",
-   "country": "Danemark",
-   "cc": "DK",
-   "family": "Marque & produit",
-   "chances": 51,
-   "why": "Marque et produit, annonce en anglais. Estimation automatique, permis de travail à prévoir.",
-   "url": "https://www.jobindex.dk/vis-job/h1720946",
-   "source": "Jobindex",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02",
-   "lang": "en",
-   "auto": true,
-   "deadline": "2026-12-29"
   },
   {
    "id": "dk-mcdonalds-aalborg-category-menu-insights-manager-2026-12",
@@ -697,24 +680,6 @@
    "lang": "",
    "auto": true,
    "deadline": "2027-01-22"
-  },
-  {
-   "id": "dk-lgismose-a-s-key-account-manager-with-knowlegde-of-the-po-2026-12",
-   "title": "Key Account Manager with knowlegde of the Polish retail market",
-   "company": "Løgismose A/S",
-   "place": "Broby",
-   "country": "Danemark",
-   "cc": "DK",
-   "family": "Vente & comptes clés",
-   "chances": 47,
-   "why": "Vente et comptes clés, annonce en anglais, grande consommation, votre secteur. Estimation automatique, permis de travail à prévoir.",
-   "url": "https://www.jobindex.dk/vis-job/h1721003",
-   "source": "Jobindex",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02",
-   "lang": "en",
-   "auto": true,
-   "deadline": "2026-12-29"
   },
   {
    "id": "no-leon-bianca-as-independent-sales-person-2026-12",
