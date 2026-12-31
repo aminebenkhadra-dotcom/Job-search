@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:26:29Z",
+ "updated": "2026-12-31T13:27:19Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -737,6 +737,21 @@
    "auto": true
   },
   {
+   "id": "groupe-label-vie-carrefo-category-manager-casablanca-2026-12",
+   "title": "Category Manager",
+   "company": "Groupe Label'Vie - Carrefour",
+   "place": "Casablanca",
+   "family": "Category",
+   "chances": 48,
+   "why": "Category management, 3 à 5 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-category-manager-recrutement-groupe-labelvie---carrefour-casablanca-189573.html",
+   "source": "ReKrute",
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-31",
+   "auto": true,
+   "deadline": "2027-02-12"
+  },
+  {
    "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",
    "title": "Directeur Marketing – International & New Businesses (H/F)",
    "company": "Sothema",
@@ -963,19 +978,6 @@
    "posted": "",
    "first_seen": "2026-11-14",
    "auto": true
-  },
-  {
-   "id": "loreal-luxe-head-of-sales-casablanca-2026-10",
-   "title": "Head of Sales · L'Oréal Luxe",
-   "company": "L'Oréal",
-   "place": "Casablanca",
-   "family": "Direction",
-   "chances": 40,
-   "why": "Luxe et grands comptes, proche de votre canal premium. Frein : une expérience de la beauté est souvent attendue.",
-   "url": "https://to.indeed.com/aaykfmg9ptl4",
-   "source": "Indeed",
-   "posted": "2026-10-01",
-   "first_seen": "2026-10-12"
   },
   {
    "id": "bb-directeur-commercial-casablanca-2026-10",
@@ -1641,6 +1643,20 @@
    "auto": true
   },
   {
+   "id": "michael-page-cabinet-de-responsable-commercial-regional-nord-h-f-equ-rabat-2026-10",
+   "title": "Responsable Commercial Régional Nord H/F - Équipements Sanitaires",
+   "company": "Michael Page · cabinet de recrutement",
+   "place": "Rabat",
+   "family": "Vente & comptes clés",
+   "chances": 30,
+   "why": "Vente et comptes clés. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.michaelpageafrica.com/fr/job-detail/responsable-commercial-nord-hf-sanitaire-collectif-rabat/ref/jn-102026-7136683",
+   "source": "Michael Page",
+   "posted": "",
+   "first_seen": "2026-12-31",
+   "auto": true
+  },
+  {
    "id": "confidentiel-chef-de-produit-casablanca-2026-12",
    "title": "Chef de Produit",
    "company": "Confidentiel",
@@ -1696,20 +1712,6 @@
    "source": "Talent.com",
    "posted": "2026-12-16",
    "first_seen": "2026-12-29",
-   "auto": true
-  },
-  {
-   "id": "centrale-automobile-cher-responsable-des-ventes-reseau-casablanca-2026-10",
-   "title": "Responsable des Ventes Réseau",
-   "company": "Centrale Automobile Chérifienne (CAC)",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 24,
-   "why": "Vente et comptes clés, 10 ans minimum demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.jobzyn.com/fr/companies/centrale-automobile-chérifienne-cac/jobs/responsable-des-ventes-reseau-casablanca",
-   "source": "Jobzyn",
-   "posted": "2026-10-30",
-   "first_seen": "2026-12-30",
    "auto": true
   }
  ]
