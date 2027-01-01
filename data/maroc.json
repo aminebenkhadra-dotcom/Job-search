@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:55:38Z",
+ "updated": "2027-01-01T22:26:02Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -735,21 +735,6 @@
    "posted": "2026-10-30",
    "first_seen": "2026-12-30",
    "auto": true
-  },
-  {
-   "id": "groupe-label-vie-carrefo-category-manager-casablanca-2026-12",
-   "title": "Category Manager",
-   "company": "Groupe Label'Vie - Carrefour",
-   "place": "Casablanca",
-   "family": "Category",
-   "chances": 48,
-   "why": "Category management, 3 à 5 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.rekrute.com/offre-emploi-category-manager-recrutement-groupe-labelvie---carrefour-casablanca-189573.html",
-   "source": "ReKrute",
-   "posted": "2026-12-12",
-   "first_seen": "2027-01-01",
-   "auto": true,
-   "deadline": "2027-02-12"
   },
   {
    "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",
@@ -1715,6 +1700,20 @@
    "first_seen": "2027-01-01",
    "auto": true,
    "deadline": "2027-01-16"
+  },
+  {
+   "id": "michael-page-cabinet-de-country-manager-h-f-coatings-casablanca-2026-06",
+   "title": "Country Manager H/F (coatings)",
+   "company": "Michael Page · cabinet de recrutement",
+   "place": "Casablanca",
+   "family": "Direction",
+   "chances": 21,
+   "why": "Direction, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.michaelpageafrica.com/fr/job-detail/country-manager-hf-coatings-casablanca/ref/jn-062026-7045645",
+   "source": "Michael Page",
+   "posted": "",
+   "first_seen": "2027-01-01",
+   "auto": true
   }
  ]
 }
