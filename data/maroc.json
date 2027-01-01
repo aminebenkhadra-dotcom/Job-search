@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:09:47Z",
+ "updated": "2027-01-01T13:55:38Z",
  "sources": [
   "ReKrute",
   "Exekutive",
@@ -737,6 +737,21 @@
    "auto": true
   },
   {
+   "id": "groupe-label-vie-carrefo-category-manager-casablanca-2026-12",
+   "title": "Category Manager",
+   "company": "Groupe Label'Vie - Carrefour",
+   "place": "Casablanca",
+   "family": "Category",
+   "chances": 48,
+   "why": "Category management, 3 à 5 ans demandés, secteur proche de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-category-manager-recrutement-groupe-labelvie---carrefour-casablanca-189573.html",
+   "source": "ReKrute",
+   "posted": "2026-12-12",
+   "first_seen": "2027-01-01",
+   "auto": true,
+   "deadline": "2027-02-12"
+  },
+  {
    "id": "sothema-directeur-marketing-international-new-busine-bouskoura-2026-12",
    "title": "Directeur Marketing – International & New Businesses (H/F)",
    "company": "Sothema",
@@ -1007,20 +1022,6 @@
    "deadline": "2027-01-12"
   },
   {
-   "id": "confidentiel-key-account-manager-casablanca-2026-10-2",
-   "title": "Key Account Manager",
-   "company": "Confidentiel",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 38,
-   "why": "Vente et comptes clés, 5 ans minimum demandés. Estimation automatique d'après l'annonce, à affiner.",
-   "url": "https://www.marocadres.com/Offre?id=2561",
-   "source": "MaroCadres",
-   "posted": "2026-10-02",
-   "first_seen": "2026-10-30",
-   "auto": true
-  },
-  {
    "id": "cercle-rh-directeur-de-projets-communication-marketing-rabat-2026-10",
    "title": "Directeur de Projets Communication & Marketing",
    "company": "Cercle RH",
@@ -1161,19 +1162,6 @@
    "posted": "2026-12-16",
    "first_seen": "2026-12-16",
    "auto": true
-  },
-  {
-   "id": "bic-associate-manager-modern-market-key-account-casablanca-2026-10",
-   "title": "Associate Manager, Modern Market Key Account",
-   "company": "BIC",
-   "place": "Casablanca",
-   "family": "Vente & comptes clés",
-   "chances": 35,
-   "why": "Grands comptes GMS et équipe de merchandiseurs, que vous connaissez. Frein : 4 à 7 ans demandés, vous êtes au-dessus.",
-   "url": "https://to.indeed.com/aavykdws92f9",
-   "source": "Indeed",
-   "posted": "2026-10-02",
-   "first_seen": "2026-10-12"
   },
   {
    "id": "confidentiel-digital-marketing-manager-casablanca-2026-10",
@@ -1712,6 +1700,21 @@
    "posted": "",
    "first_seen": "2026-12-31",
    "auto": true
+  },
+  {
+   "id": "crit-chef-des-ventes-secteur-automobile-casablanca-2026-11",
+   "title": "Chef Des Ventes – Secteur Automobile",
+   "company": "CRIT",
+   "place": "Casablanca",
+   "family": "Vente & comptes clés",
+   "chances": 22,
+   "why": "Vente et comptes clés, 3 à 20 ans demandés, secteur éloigné de votre parcours. Estimation automatique d'après l'annonce, à affiner.",
+   "url": "https://www.rekrute.com/offre-emploi-chef-des-ventes-secteur-automobile-recrutement-crit-casablanca-188527.html",
+   "source": "ReKrute",
+   "posted": "2026-11-16",
+   "first_seen": "2027-01-01",
+   "auto": true,
+   "deadline": "2027-01-16"
   }
  ]
 }
